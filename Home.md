@@ -16,4 +16,10 @@ This very wiki page - and in fact, even the project name - is still a draft and 
 
 * Decide on site structure, i.e our own approach to a Q&A system.
 
+* Assign a technical lead and agree on a set of architectural and code style guidelines in written form.
+
+* Coordinate everyone's general attributions and roles, and begin development.
+
 * Decide on the community management approach.
+
+* Decide on which site(s) to replicate first.
