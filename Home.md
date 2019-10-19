@@ -1,9 +1,19 @@
-Welcome to the expert-engine wiki!
+# Welcome to the expert-engine wiki!
 
 This project was created to coordinate and keep track of current efforts by a group of (mostly unsatisfied) users of Stack Overflow and the Stack Exchange Network to develop an alternative to these platforms.
 
 The group has first gathered on 2019-10-16 over an off-site online chat system. Our preliminary focus is to come up with a plan on how this ideal can be achieved best, and to gather enough able hands to make it possible.
 
-At this point most of it all is still being drafted. This wiki should be updated regularly as we define more aspects, technical or otherwise, that are required to succeed in this endeavor.
+This wiki will be updated regularly as we define more aspects, technical or otherwise, that are required to succeed in this endeavor. This homepage will be consistently updated to provide accurate and up-to-date resources about the project.
 
 This very wiki page - and in fact, even the project name - is still a draft and is subject to change.
+
+# Project TODO list:
+
+* Come up with a creative, modern name.
+
+* Decide on what framework and language to build the project in.
+
+* Decide on site structure, i.e our own approach to a Q&A system.
+
+* Decide on the community management approach.
