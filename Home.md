@@ -14,7 +14,7 @@ This very wiki page - and in fact, even the project name - is still a draft and 
 
 * Come up with a creative, modern name.
 
-* Decide on what framework and language to build the project in.
+* Decide on whether to use a frontend framework and if so, which one.
 
 * Decide on site structure, i.e our own approach to a Q&A system.
 
