@@ -2,7 +2,7 @@ This page will contain the organizational structure, which will likely evolve ov
 
 Current primary roles include:
 
-* Team Lead - Voting in process
+* Team Lead - Voting in progress
 * Documentation Lead - [Monica Cellio](https://github.com/cellio)
-* Tech Lead - Voting in process
+* Tech Lead - Voting in progress
 
