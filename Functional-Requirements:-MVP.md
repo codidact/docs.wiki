@@ -1,0 +1,29 @@
+Let's make sure we all agree, broadly, on what we're building.  This page is for *functional* requirements, not implementation details, and focuses on the minimum viable product (MVP).
+
+## Questions and answers
+
+- Users will be able to ask and answer basically like on Stack Exchange.
+- Tags.
+- Some on-hold/reopen mechanism?  (We'll need this at some point, but is it MVP?)
+- Anybody can edit.  (Are edit reviews part of the MVP?)
+- Voting and reputation initially like Stack Exchange, but configurable later.
+
+## Users
+
+- User profiles link to all of a user's public actions.
+- User profiles imported from a Stack Exchange site link back to the SE profile (for convenience but possibly needed for the attribution requirement).
+- Some answer for user login.
+
+## Site features
+
+- Each site has some place for discussions *about* the site, whether that's a per-site meta site or something else.
+- Some way to leave feedback on posts, whether that's comments, a "talk" page, or something else.
+- *Not MVP:* chat.
+
+## Integration with Stack Exchange
+
+- A new site can be seeded from a Stack Exchange site in a way that adds the links needed by the license.
+- A site can be periodically updated from SE to get new posts and non-conflicting edits.  For MVP: if a post has been edited locally it's ok to just not accept edits from SE any more, instead of trying to merge.  Later we'll want to do something better here.  We probably do *not* want to take deletion events from SE.
+- A user can "claim" the corresponding SE user (verification method TBD) and content, which *should* (check legalities) let us stop maintaining backlinks for that content.
+
+## ...
