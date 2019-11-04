@@ -3,11 +3,14 @@ Let's make sure we all agree, broadly, on what we're building.  This page is for
 ## Questions and answers
 
 - Users will be able to ask and answer basically like on Stack Exchange.
+- Questions and answers can use formatted text. Probably CommonMark, which is close enough to SE markdown that importing from SE should mostly work.
+- On-site notifications of answers. Email can come later.
 - Questions and answers can include images *need to determine storage - i.e., local vs. 3rd-party like imgur*
 - Tags *For questions only (like SE) or also for answers?* *What process for creating tags?*
 - Some on-hold/reopen mechanism?  (We'll need this at some point, but is it MVP?) *Arguably at least some hold will be needed for the first time (probably day 1!) that a question gets posted that is messed-up-but-not-intentionally-bad/spam*.
 - Anybody can edit.  (Are edit reviews part of the MVP?) *Reviews and/or minimum reputation is likely needed to avoid garbage edits and newbie edit wars.*
 - Voting and reputation initially like Stack Exchange, but configurable later. *Some basic reputation factors - e.g., 5 for question, 10 for answer, 15 for accepted answer should to be in place initially. Things like bounties could come later.*
+- Some form of flagging/reporting. Even if it doesn't get much use at first, the cases where it's needed can get very bad.
 
 ## Users
 
