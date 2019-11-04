@@ -25,6 +25,6 @@ Let's make sure we all agree, broadly, on what we're building.  This page is for
 
 - A new site can be seeded from a Stack Exchange site in a way that adds the links needed by the license.
 - A site can be periodically updated from SE to get new posts and non-conflicting edits.  For MVP: if a post has been edited locally it's ok to just not accept edits from SE any more, instead of trying to merge.  Later we'll want to do something better here.  We probably do *not* want to take deletion events from SE.
-- A user can "claim" the corresponding SE user (verification method TBD *maybe require a profile edit to add a specified random code, like Let's Encrypt and some other systems can use DNS TXT records to verify domain control?*) and content, which *should* (check legalities) let us stop maintaining backlinks for that content.
+- A user can "claim" the corresponding SE user (verification method TBD *probably OAuth will work, but if that is unavailable then maybe require a profile edit to add a specified random code, like Let's Encrypt and some other systems can use DNS TXT records to verify domain control?*) and content, which *should* (check legalities) let us stop maintaining backlinks for that content.
 
 ## ...
