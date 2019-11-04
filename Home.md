@@ -2,7 +2,7 @@
 
 This project was created to coordinate and keep track of current efforts by a group of (mostly unsatisfied) users of Stack Overflow and the Stack Exchange Network to develop an alternative to these platforms.
 
-The group has first gathered on 2019-10-16 over an off-site online chat system. Our preliminary focus is to come up with a plan on how this ideal can be achieved best, and to gather enough able hands to make it possible.
+The group first gathered on 2019-10-16 over an off-site online chat system. Our preliminary focus is to come up with a plan on how this idea can be achieved best, and to gather enough able hands to make it possible.
 
 This wiki will be updated regularly as we define more aspects, technical or otherwise, that are required to succeed in this endeavor. This homepage will be consistently updated to provide accurate and up-to-date resources about the project.
 
