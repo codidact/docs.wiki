@@ -1,6 +1,6 @@
 Let's make sure we all agree, broadly, on what we're building.  This page is *ideas* for *functional* requirements, not implementation details, and focuses on the minimum viable product (MVP).
 
-*This page was a starting list.  MVP features are being discussed on the [forum](https://forum.exchangestack.exchange/).  Feel free to link them here, but treat the forum as authoritative for now.  When we start reaching consensus on the forum we can update this page.*(
+*This page was a starting list.  MVP features are being discussed on the [forum](https://forum.codidact.org/).  Feel free to link them here, but treat the forum as authoritative for now.  When we start reaching consensus on the forum we can update this page.*
 
 
 ## Questions and answers
