@@ -1,4 +1,7 @@
-Let's make sure we all agree, broadly, on what we're building.  This page is for *functional* requirements, not implementation details, and focuses on the minimum viable product (MVP).
+Let's make sure we all agree, broadly, on what we're building.  This page is *ideas* for *functional* requirements, not implementation details, and focuses on the minimum viable product (MVP).
+
+*This page was a starting list.  MVP features are being discussed on the [forum](https://forum.exchangestack.exchange/).  Feel free to link them here, but treat the forum as authoritative for now.  When we start reaching consensus on the forum we can update this page.*(
+
 
 ## Questions and answers
 
@@ -6,15 +9,15 @@ Let's make sure we all agree, broadly, on what we're building.  This page is for
 - Questions and answers can use formatted text. Probably CommonMark, which is close enough to SE markdown that importing from SE should mostly work.
 - On-site notifications of answers. Email can come later.
 - Questions and answers can include images *need to determine storage - i.e., local vs. 3rd-party like imgur*
-- Tags *For questions only (like SE) or also for answers?* *What process for creating tags?*
+- [Tags](https://forum.exchangestack.exchange/t/categorizing-questions-with-tags/43/3) *For questions only (like SE) or also for answers?* *What process for creating tags?*
 - Some on-hold/reopen mechanism?  (We'll need this at some point, but is it MVP?) *Arguably at least some hold will be needed for the first time (probably day 1!) that a question gets posted that is messed-up-but-not-intentionally-bad/spam*.
 - Anybody can edit.  (Are edit reviews part of the MVP?) *Reviews and/or minimum reputation is likely needed to avoid garbage edits and newbie edit wars.*
-- Voting and reputation initially like Stack Exchange, but configurable later. *Some basic reputation factors - e.g., 5 for question, 10 for answer, 15 for accepted answer should to be in place initially. Things like bounties could come later.*
+- [Voting](https://forum.exchangestack.exchange/t/mvp-proposal-quality-control/41) and reputation initially like Stack Exchange, but configurable later. *Some basic reputation factors - e.g., 5 for question, 10 for answer, 15 for accepted answer should to be in place initially. Things like bounties could come later.*
 - Some form of flagging/reporting. Even if it doesn't get much use at first, the cases where it's needed can get very bad.
 
 ## Users
 
-- User profiles link to all of a user's public actions.
+- [User profiles](https://forum.exchangestack.exchange/t/user-public-profiles-in-mvp/44) link to all of a user's public actions.
 - User profiles imported from a Stack Exchange site link back to the SE profile (for convenience but possibly needed for the attribution requirement).
 - Some answer for user login.
 
