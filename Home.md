@@ -1,4 +1,4 @@
-# Welcome to the expert-engine wiki!
+# Welcome to the Codidact wiki!
 
 This project was created to coordinate and keep track of current efforts by a group of (mostly unsatisfied) users of Stack Overflow and the Stack Exchange Network to develop an alternative to these platforms.
 
@@ -8,9 +8,9 @@ This wiki will be updated regularly as we define more aspects, technical or othe
 
 This very wiki page - and in fact, even the project name - is still a draft and is subject to change.
 
-- [Functional requirements: MVP](https://github.com/expert-engine/docs/wiki/Functional-Requirements:-MVP)
+- [Functional requirements: MVP](https://github.com/codidact/docs/wiki/Functional-Requirements:-MVP)
 
-- [View the spec](https://github.com/zoxuyu/expert-engine/wiki/Spec), the list of concrete decisions made about the site
+- [View the spec](https://github.com/codidact/docs/wiki/Spec), the list of concrete decisions made about the site
 
 # The Elevator Pitch
 
