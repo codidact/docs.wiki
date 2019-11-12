@@ -10,8 +10,6 @@ This very wiki page - and in fact, even the project name - is still a draft and 
 
 - [Functional requirements: MVP](https://github.com/codidact/docs/wiki/Functional-Requirements:-MVP)
 
-- [View the spec](https://github.com/codidact/docs/wiki/Spec), the list of concrete decisions made about the site
-
 # The Elevator Pitch
 
 Our goal is to build an open-source platform for community-driven Q&A sites similar to Stack Exchange's, including the ability to import content (per the CC-BY-SA license) from SE both initially and on an ongoing basis.  We'll fund it by seeking donations, not by paywalls, and work with individual communities that want to join us.  (Something about centralized vs. decentralized goes here.)
