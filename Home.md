@@ -6,7 +6,7 @@ The group first gathered on 2019-10-16 over an off-site online chat system. Our 
 
 This wiki will be updated regularly as we define more aspects, technical or otherwise, that are required to succeed in this endeavor. This homepage will be consistently updated to provide accurate and up-to-date resources about the project.
 
-This very wiki page - and in fact, even the project name - is still a draft and is subject to change.
+This very wiki page is still a draft and is subject to change.
 
 - [Functional requirements: MVP](https://github.com/codidact/docs/wiki/Functional-Requirements:-MVP)
 
