@@ -28,6 +28,8 @@ Who to ask about stuff:
 - Tech lead: [ArtOfCode](https://forum.codidact.org/u/artofcode/summary)
 - Doc lead: [Cellio](https://forum.codidact.org/u/cellio/summary)
 
+See also: [teams and roles](https://github.com/codidact/docs/wiki/Teams-and-Roles).
+
 
 # Project TODO list:
 
