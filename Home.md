@@ -23,11 +23,6 @@ The best way to get involved with this project is to jump into the [forum](https
 
 There is still a Discord server, which is where this group started, but we're trying to move activity to the forum for easier tracking and better visibility.
 
-Who to ask about stuff:
-- Team lead (overall management): [Marc.2377](https://forum.codidact.org/u/marc.2377/summary)
-- Tech lead: [ArtOfCode](https://forum.codidact.org/u/artofcode/summary)
-- Doc lead: [Cellio](https://forum.codidact.org/u/cellio/summary)
-
 See also: [teams and roles](https://github.com/codidact/docs/wiki/Teams-and-Roles).
 
 
