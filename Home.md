@@ -8,21 +8,33 @@ This wiki will be updated regularly as we define more aspects, technical or othe
 
 This very wiki page is still a draft and is subject to change.
 
-- [Functional requirements: MVP](https://github.com/codidact/docs/wiki/Functional-Requirements:-MVP)
 
 # The Elevator Pitch
 
 Our goal is to build an open-source platform for community-driven Q&A sites similar to Stack Exchange's, including the ability to import content (per the CC-BY-SA license) from SE both initially and on an ongoing basis.  We'll fund it by seeking donations, not by paywalls, and work with individual communities that want to join us.  (Something about centralized vs. decentralized goes here.)
 
-# Project TODO list:
+- [Functional requirements: MVP (_far_ from complete!)](https://github.com/codidact/docs/wiki/Functional-Requirements:-MVP)
 
-* Come up with a creative, modern name.
+
+# Getting Involved
+
+The best way to get involved with this project is to jump into the [forum](https://forum.codidact.org/).  Of particular note is the MVP tag.  Help us prioritize and refine feature ideas!  All are welcome.
+
+There is still a Discord server, which is where this group started, but we're trying to move activity to the forum for easier tracking and better visibility.
+
+Who to ask about stuff:
+- Team lead (overall management): [Marc.2377](https://forum.codidact.org/u/marc.2377/summary)
+- Tech lead: [ArtOfCode](https://forum.codidact.org/u/artofcode/summary)
+- Doc lead: [Cellio](https://forum.codidact.org/u/cellio/summary)
+
+
+# Project TODO list:
 
 * Decide on whether to use a frontend framework and if so, which one.
 
 * Decide on site structure, i.e our own approach to a Q&A system.
 
-* Assign a technical lead and agree on a set of architectural and code style guidelines in written form.
+* Agree on a set of architectural and code style guidelines in written form.
 
 * Settle on a license for the software.
 
