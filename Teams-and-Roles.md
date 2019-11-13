@@ -4,7 +4,7 @@ Work on Codidact is distributed thusly:
 
 - [GitHub](https://github.com/codidact), for actual development
 
-- [Discord](https://discord.gg/KEUQpdf), for casual chat -- we're trying to move artifacts out of there so nobody has to dig through Discord
+- [Discord](https://discord.gg/KEUQpdf), for casual chat -- we're trying to move artifacts out of there so nobody has to dig through Discord, and are archiving some old channels there
 
 
 All leads (team lead, tech lead, doc lead at present) are administrators on the forum and Discord.  The forum sysadmin is [Bertieb](https://forum.codidact.org/u/bertieb).  [ManassehKatz](https://forum.codidact.org/u/manassehkatz) is the sysadmin for https://codidact.org/.
