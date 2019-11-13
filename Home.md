@@ -23,7 +23,7 @@ The best way to get involved with this project is to jump into the [forum](https
 
 There is still a Discord server, which is where this group started, but we're trying to move activity to the forum for easier tracking and better visibility.
 
-See also: [teams and roles](https://github.com/codidact/docs/wiki/Teams-and-Roles).
+See also: [organizational structure](https://github.com/codidact/docs/wiki/Organizational-Structure).
 
 
 # Project TODO list:
