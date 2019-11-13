@@ -21,7 +21,13 @@ Our goal is to build an open-source platform for community-driven Q&A sites simi
 
 The best way to get involved with this project is to jump into the [forum](https://forum.codidact.org/).  Of particular note is the MVP tag.  Help us prioritize and refine feature ideas!  All are welcome.
 
-There is still a Discord server, which is where this group started, but we're trying to move activity to the forum for easier tracking and better visibility.
+Work on Codidact is distributed thusly:
+
+- the [forum](https://forum.codidact.org/), for working out ideas, talking about use cases, building consensus, etc
+
+- [GitHub](https://github.com/codidact), for actual development
+
+- [Discord](https://discord.gg/KEUQpdf), for casual chat -- we're trying to move artifacts out of there so nobody has to dig through Discord, and are archiving some old channels there
 
 See also: [organizational structure](https://github.com/codidact/docs/wiki/Organizational-Structure).
 
