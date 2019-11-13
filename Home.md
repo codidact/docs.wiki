@@ -13,7 +13,8 @@ This very wiki page is still a draft and is subject to change.
 
 Our goal is to build an open-source platform for community-driven Q&A sites similar to Stack Exchange's, including the ability to import content (per the CC-BY-SA license) from SE both initially and on an ongoing basis.  We'll fund it by seeking donations, not by paywalls, and work with individual communities that want to join us.  (Something about centralized vs. decentralized goes here.)
 
-- [Functional requirements: MVP (_far_ from complete!)](https://github.com/codidact/docs/wiki/Functional-Requirements:-MVP)
+[Requirements, under development](https://github.com/codidact/docs/wiki/Requirements:-MVP).
+
 
 
 # Getting Involved
