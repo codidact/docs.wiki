@@ -10,7 +10,7 @@ Posts:
 - We should develop and maintain an editing culture. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
 - Up- and down-voting on posts. ([under discussion](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
 
-Tags ([source](https://forum.codidact.org/t/categorizing-questions-with-tags/43/6?u=cellio))
+Tags ([source](https://forum.codidact.org/t/categorizing-questions-with-tags/43/6?u=cellio)):
 - Each question has 1–5 tags.
 - Tag names are alphanumerics and a few punctuation signs.
 - Each tag has an optional text description. (Wiki is not required for MVP but nice to have.)
