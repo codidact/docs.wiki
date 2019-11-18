@@ -23,6 +23,7 @@ Let's make sure we all agree, broadly, on what we're building.  This page is *id
 
 ## Site features
 
+- A simple text-based search (text-only for MVP) and searching within a tag
 - Each site has some place for discussions *about* the site, whether that's a per-site meta site or something else.
 - Some way to leave feedback on posts, whether that's comments, a "talk" page, or something else.
 - *Not MVP:* chat.
