@@ -18,6 +18,8 @@ Comments:
 Moderation:
 - Flagging of posts and comments. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
 
+User profile:
+- A user profile exists; exact contents are [under discussion](https://forum.codidact.org/t/user-public-profiles-in-mvp/44/21?u=cellio).
 
 ## Sysadmin/Devops Requirements
 
