@@ -10,6 +10,14 @@ Posts:
 - We should develop and maintain an editing culture. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
 - Up- and down-voting on posts. ([under discussion](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
 
+Tags ([source](https://forum.codidact.org/t/categorizing-questions-with-tags/43/6?u=cellio))
+- Each question has 1–5 tags.
+- Tag names are alphanumerics and a few punctuation signs.
+- Each tag has an optional text description. (Wiki is not required for MVP but nice to have.)
+- Anybody with a certain privilege can create a tag.
+- Anybody with a certain privilege can edit tag descriptions.
+- People can browse the list of tags.
+
 Comments:
 - Comments should exist, but with low visibility. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
 - It should be possible to ping a user (or even better: a few users) from a comment. This will result in a notification. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
