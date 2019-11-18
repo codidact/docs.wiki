@@ -4,8 +4,20 @@ There are some [seed ideas for functional requirements](https://github.com/codid
 
 ## Functional Requirements
 
+Posts:
 - We will have some form of up/down voting on posts. ([source](https://forum.codidact.org/t/mvp-proposal-quality-control/41/6))
 - We will allow posts to be closed and deleted; details of closure TBD. ([source](https://forum.codidact.org/t/mvp-proposal-quality-control/41/6))
+- We should develop and maintain an editing culture. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
+- Up- and down-voting on posts. ([under discussion](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
+
+Comments:
+- Comments should exist, but with low visibility. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
+- It should be possible to ping a user (or even better: a few users) from a comment. This will result in a notification. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
+- Comments are threaded. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
+
+Moderation:
+- Flagging of posts and comments. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
+
 
 ## Sysadmin/Devops Requirements
 
