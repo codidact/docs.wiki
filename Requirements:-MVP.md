@@ -4,6 +4,8 @@ There are some [seed ideas for functional requirements](https://github.com/codid
 
 ## Functional Requirements
 
+- We will have some form of up/down voting on posts. ([source](https://forum.codidact.org/t/mvp-proposal-quality-control/41/6))
+- We will allow posts to be closed and deleted; details of closure TBD. ([source](https://forum.codidact.org/t/mvp-proposal-quality-control/41/6))
 
 ## Sysadmin/Devops Requirements
 
