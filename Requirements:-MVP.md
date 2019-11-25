@@ -35,3 +35,7 @@ Legal:
 
 ## Stack
 We will use C#/ASP.NET Core, with PostgreSQL as a database, and Razor views.
+
+## Community building
+
+There will not be a formal community creation process in MVP. We will start with existing Stack Exchange communities for now. ([source](https://forum.codidact.org/t/community-creation-in-mvp/115/5?u=luap42))
