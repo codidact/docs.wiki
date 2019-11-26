@@ -27,10 +27,18 @@ Moderation:
 - Flagging of posts and comments. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
 
 User profile:
-- A user profile exists; exact contents are [under discussion](https://forum.codidact.org/t/user-public-profiles-in-mvp/44/21?u=cellio).
+- Contains the following elements ([source](https://forum.codidact.org/t/user-public-profiles-in-mvp/44/21?u=cellio))
+  - Username
+  - Free-form profile text
+  - Own activity log
+  - Optional associated Stack Exchange account
+- Nice to have but not MVP: avatar
 
 Interface:
 - Support for localization, meaning a place to hook it in.  MVP does not require actually localizing anything non-English, just that there be a path. ([source](https://discordapp.com/channels/634104110131445811/644016067441721344/644364650326130699))
+- Search: ([source](https://forum.codidact.org/t/on-site-search-including-metadata/60/7?u=cellio))
+  - Text-only on-site search.
+  - Show and search all questions within a tag.
 
 Legal:
 - We will handle legal requests manually to begin with. ([source](https://forum.codidact.org/t/mvp-legal-issues-gdpr-copyright-and-trademarks/53/3?u=cellio))
