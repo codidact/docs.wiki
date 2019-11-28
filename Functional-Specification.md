@@ -37,6 +37,7 @@ The following are shown/linked on every page of a community:
   - "the usual footer stuff", TBD (legal, contact, etc)
 
 The question list presents, as the name implies, a list of questions that have been asked.  Each item in the list shows the title of the question and its tags.  The title links to the question page and each tag links to its tag page.  By default questions are presented in reverse-chronological order of last modification time.  (In the future other ways of sorting and filtering will be possible.)  The view presents a reasonably-sized list of questions and provides a way to see more.
+- *Intentionally omitted: question score, pending decisions about whether/how questions are scored.*
 
 An individual question page shows:
 - in the question section: title, full question text, tags (as links), user name/link for the asker
@@ -45,6 +46,7 @@ An individual question page shows:
 - for each post, a way to edit and a way to see edit history
 
 Answer order on a question page is determined by score.  Score is derived from votes in a manner to be determined (and specified separately).
+- *Intentionally omitted: anything about accepted answers.*
 
 A tag page shows the name of the tag, its short description (if present), its long description (if present), and a list of questions using that tag.  (*Ordered how?  Assume filters are not MVP.*)
 
@@ -57,6 +59,7 @@ Question bodies, answers, and tag descriptions use CommonMark.  When creating or
 User login and account creation will be specified separately.
 
 Search allows a user to enter text and/or tag names.  A search containing a tag name returns only results using that tag.  Questions and answers are searchable.  (TBD: feedback too?)
+- *Intentionally not addressed: order of search results.*
 
 Codidact will provide static help content (for now) and static page-footer content.
 
