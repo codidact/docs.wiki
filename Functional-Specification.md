@@ -23,7 +23,7 @@ Subsections (or sub-pages, as needed) will develop these functional areas in mor
 
 ## Web Interface (High-Level View)
 
-Each community has a URL of the form *community-name*.*server-name*.TLD.
+Each community has a URL of the form *community-name*.*instance-name*.TLD.
 
 Each community has a banner containing its name and optional graphic elements.  This banner appears on every page on that community's site.
 
