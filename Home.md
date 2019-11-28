@@ -11,10 +11,11 @@ This very wiki page is still a draft and is subject to change.
 
 # The Elevator Pitch
 
-Our goal is to build an open-source platform for community-driven Q&A sites similar to Stack Exchange's, including the ability to import content (per the CC-BY-SA license) from SE both initially and on an ongoing basis.  We'll fund it by seeking donations, not by paywalls, and work with individual communities that want to join us.  (Something about centralized vs. decentralized goes here.)
+Our goal is to enable community-driven and community-governed Q&A.  We want to build a place for questions, a place for answers, a place for community.
+
+To do this, we'll build an open-source platform for Q&A sites and host an instance of it for interested communities.  We'll fund the effort by seeking donations, not by paywalls, and work with individual communities that want to join us on customizations to fit their needs.
 
 [Requirements, under development](https://github.com/codidact/docs/wiki/Requirements:-MVP).
-
 
 
 # Getting Involved
