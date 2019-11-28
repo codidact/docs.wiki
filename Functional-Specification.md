@@ -40,10 +40,10 @@ The question list presents, as the name implies, a list of questions that have b
 - *Intentionally omitted: question score, pending decisions about whether/how questions are scored.*
 
 An individual question page shows:
-- in the question section: title, full question text, tags (as links), user name/link for the asker
-- all answers with user name/link for their authors and answer scores
+- in the question section: title, full question text, tags (as links), user name/link for the asker, timestamp
+- all answers with user name/link for their authors, timestamps, and answer scores
 - for each post, access to the feedback feature (to be further specified separately)
-- for each post, a way to edit and a way to see edit history
+- for each post, a way to edit and a way to see edit history with timestamps
 
 Answer order on a question page is determined by score.  Score is derived from votes in a manner to be determined (and specified separately).
 - *Intentionally omitted: anything about accepted answers.*
