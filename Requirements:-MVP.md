@@ -40,6 +40,10 @@ Interface:
   - Text-only on-site search.
   - Show and search all questions within a tag.
 
+Customization of site design ([source](https://forum.codidact.org/t/customization-of-sites/116/6?u=cellio)):
+- Sites are able to change their color set and header images.
+- Sites can customize CSS.
+
 Legal:
 - We will handle legal requests manually to begin with. ([source](https://forum.codidact.org/t/mvp-legal-issues-gdpr-copyright-and-trademarks/53/3?u=cellio))
 - We must have legal policies in place in MVP, to include information on GDPR, DMCA, and contact details for legal requests. ([source](https://forum.codidact.org/t/mvp-legal-issues-gdpr-copyright-and-trademarks/53/3?u=cellio))
