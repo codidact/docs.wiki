@@ -21,7 +21,7 @@ A Codidact instance has administrators, who have access to PII when needed and c
 
 Subsections (or sub-pages, as needed) will develop these functional areas in more detail.
 
-## Wab Interface (High-Level View)
+## Web Interface (High-Level View)
 
 Each community has a URL of the form *community-name*.*server-name*.TLD.
 
