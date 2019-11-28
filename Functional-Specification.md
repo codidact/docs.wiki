@@ -6,7 +6,7 @@ Codidact is a web-based Q&A platform with similarities to Stack Exchange.  A Cod
 
 A community has the following kinds of content:
 - Questions, which must have one or more tags (which link to tag descriptions).
-- Answers, which are attached to (and responses to) questions.  Answers are sorted based on votes to place the most-supported answers at the top.
+- Answers, which are attached to (and responses to) questions.  Answers are sorted based on scores to place the most-supported answers at the top.
 - Feedback, which can be attached to questions or answers.
 - Tag descriptions, one per tag, containing a short summary and an optional longer description.
 - User profiles, which provide access to all of a user's activity in that community and may contain personalization.  A user's questions, answers, and feedback link to the user profile.
