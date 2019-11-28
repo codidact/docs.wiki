@@ -20,3 +20,41 @@ Communities have moderators, who can act on any community content including dele
 A Codidact instance has administrators, who have access to PII when needed and can take actions that moderators cannot take (such as investigating sockpuppets).
 
 Subsections (or sub-pages, as needed) will develop these functional areas in more detail.
+
+## Wab Interface (High-Level View)
+
+Each community has a URL of the form *community-name*.*server-name*.TLD.
+
+Each community has a banner containing its name and optional graphic elements.  This banner appears on every page on that community's site.
+
+The following are shown/linked on every page of a community:
+  - help
+  - login controls: sign in / register (if logged out), sign out (if logged in)
+  - link to current user's profile (if logged in)
+  - question list and individual questions
+  - ask question
+  - search
+  - "the usual footer stuff", TBD (legal, contact, etc)
+
+The question list presents, as the name implies, a list of questions that have been asked.  Each item in the list shows the title of the question and its tags.  The title links to the question page and each tag links to its tag page.  By default questions are presented in reverse-chronological order of last modification time.  (In the future other ways of sorting and filtering will be possible.)  The view presents a reasonably-sized list of questions and provides a way to see more.
+
+An individual question page shows:
+- in the question section: title, full question text, tags (as links), user name/link for the asker
+- all answers with user name/link for their authors and answer scores
+- for each post, access to the feedback feature (to be further specified separately)
+- for each post, a way to edit and a way to see edit history
+
+Answer order on a question page is determined by score.  Score is derived from votes in a manner to be determined (and specified separately).
+
+A tag page shows the name of the tag, its short description (if present), its long description (if present), and a list of questions using that tag.  (*Ordered how?  Assume filters are not MVP.*)
+
+A list of all tags with their short descriptions and links to tag pages is available.  (*And needs to be linked somewhere appropriate.*)
+
+The "ask question" page allows a logged-in user to enter a question title, body, and tags, all of which are required.  (For restrictions on asking, see "privileges" and "rate limits" when they're written.)  An anonymous user visiting this page is prompted to log in or create an account.
+
+User login and account creation will be specified separately.
+
+Search allows a user to enter text and/or tag names.  A search containing a tag name returns only results using that tag.  Questions and answers are searchable.  (TBD: feedback too?)
+
+Codidact will provide static help content (for now) and static page-footer content.
+
