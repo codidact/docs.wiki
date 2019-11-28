@@ -52,6 +52,8 @@ A list of all tags with their short descriptions and links to tag pages is avail
 
 The "ask question" page allows a logged-in user to enter a question title, body, and tags, all of which are required.  (For restrictions on asking, see "privileges" and "rate limits" when they're written.)  An anonymous user visiting this page is prompted to log in or create an account.
 
+Question bodies, answers, and tag descriptions use CommonMark.  When creating or editing them, users have access to a preview of the rendered content.  (TBD: CommonMark for feedback (comments) too?  No preview, presumably.)
+
 User login and account creation will be specified separately.
 
 Search allows a user to enter text and/or tag names.  A search containing a tag name returns only results using that tag.  Questions and answers are searchable.  (TBD: feedback too?)
