@@ -56,6 +56,13 @@ The "ask question" page allows a logged-in user to enter a question title, body,
 
 Question bodies, answers, and tag descriptions use CommonMark.  When creating or editing them, users have access to a preview of the rendered content.  (TBD: CommonMark for feedback (comments) too?  No preview, presumably.)
 
+Questions, answers, and tag descriptions have affordances for the following:
+- edit (interacts with privileges)
+- show edit history
+- flag
+
+When flagging content, a user chooses a flag reason from a list or types custom text.  Flags are shown to moderators.  For flag-handling, see the moderation specification.  In the future, communities will be able to customize the built-in flag reasons.
+
 User login and account creation will be specified separately.
 
 Search allows a user to enter text and/or tag names.  A search containing a tag name returns only results using that tag.  Questions and answers are searchable.  (TBD: feedback too?)
@@ -64,3 +71,16 @@ Search allows a user to enter text and/or tag names.  A search containing a tag 
 Codidact will provide static help content (for now) and static page-footer content.
 
 A place for meta discussions exists and is linked somewhere TBD.
+
+----
+
+Other specs alluded to here that need to be written:
+
+- feedback
+- privileges
+- rate limits
+- user login and account creation
+- user profile (page, editing, required info)
+- moderation
+- votes and scores
+
