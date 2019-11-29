@@ -27,7 +27,7 @@ Subsections (or sub-pages, as needed) will develop these functional areas in mor
 
 Each community has a URL of the form *community-name*.*instance-name*.TLD.
 
-Each community has a banner containing its name and optional graphic elements.  This banner appears on every page on that community's site.
+Each community has a banner containing its name and optional graphic elements.  This banner appears on every page on that community's site.  Each community can customize its color set and CSS.
 
 The following are available on every page of a community:
   - help
