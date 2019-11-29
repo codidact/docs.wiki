@@ -33,7 +33,7 @@ The following are available on every page of a community:
   - help
   - login controls: sign in / register (if logged out), sign out (if logged in)
   - link to current user's profile (if logged in)
-  - question list and individual questions
+  - link to question list
   - ask question
   - search
   - "the usual footer stuff", TBD (legal, contact, etc)
