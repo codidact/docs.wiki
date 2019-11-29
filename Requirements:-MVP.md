@@ -27,7 +27,7 @@ Moderation:
 - Flagging of posts and comments. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
 
 Reputation and privileges ([source](https://forum.codidact.org/t/mvp-discussion-reputation/99/41?u=cellio) ad loc):
-- We do not display a user reputation number even if we compute one under the hood.
+- We do not display a single user reputation number even if we compute one under the hood.
 - We do display whatever “stats” we’re tracking for privileges on the user profile page.
 - User can see their progress toward a particular privilege on the help page for that privilege.
 - (more about privileges TBD in other threads)
