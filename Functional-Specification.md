@@ -13,6 +13,8 @@ A community has the following kinds of content:
 - Question lists, to enable browsing and seeing updates.  As with Stack Exchange, a user visiting the site sees a reverse-chronological list of questions with recent activity. Other sorting options are planned.
 - A place for meta discussion.
 
+(There will be additional types of content in the future.  This list is for the MVP.)
+
 To participate, a user must have and log into an account.  Core user actions include asking questions, answering questions, providing feedback, voting, and editing questions, answers, and tag descriptions.  Some actions are restricted until a user earns corresponding privileges.  Privileges are earned through community activity.
 
 Communities have moderators, who can act on any community content including deleting material.  All deletions are soft, both to allow undeletion and for auditing.  Moderators are able to respond to flags on content raised by users.  Moderators can temporarily restrict a user's specific privileges (for example, removing the ability to provide feedback for a day).  Moderators do not (at this time) have access to PII.
