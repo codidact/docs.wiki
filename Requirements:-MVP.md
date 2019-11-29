@@ -53,6 +53,7 @@ Customization of site design ([source](https://forum.codidact.org/t/customizatio
 Legal:
 - We will handle legal requests manually to begin with. ([source](https://forum.codidact.org/t/mvp-legal-issues-gdpr-copyright-and-trademarks/53/3?u=cellio))
 - We must have legal policies in place in MVP, to include information on GDPR, DMCA, and contact details for legal requests. ([source](https://forum.codidact.org/t/mvp-legal-issues-gdpr-copyright-and-trademarks/53/3?u=cellio))
+- We must have a way to indicate the license of an individual post if different from the site default. ([source](https://forum.codidact.org/t/mvp-support-for-multiple-content-licenses/313/7?u=cellio); this is for imported content not content created directly on a Codidact site)
 
 ## Stack
 We will use C#/ASP.NET Core, with PostgreSQL as a database, and Razor views.
