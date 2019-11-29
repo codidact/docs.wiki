@@ -29,7 +29,7 @@ Each community has a URL of the form *community-name*.*instance-name*.TLD.
 
 Each community has a banner containing its name and optional graphic elements.  This banner appears on every page on that community's site.
 
-The following are shown/linked on every page of a community:
+The following are available on every page of a community:
   - help
   - login controls: sign in / register (if logged out), sign out (if logged in)
   - link to current user's profile (if logged in)
