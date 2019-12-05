@@ -15,6 +15,8 @@ To do this, we'll build an open-source platform for Q&A sites and host an instan
 
 Every community is different and needs vary.  One size does not fit all, so our platform will be highly customizable.  We will work with individual communities that want to join to learn what they need and help them create it.
 
+We aspire to create software that is as accessible as possible, including localization.
+
 [Requirements, under development](https://github.com/codidact/docs/wiki/Requirements:-MVP).
 
 
