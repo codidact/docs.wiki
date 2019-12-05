@@ -4,8 +4,6 @@ This project was created to coordinate and keep track of current efforts by a gr
 
 The group first gathered on 2019-10-16 over an off-site online chat system. Our preliminary focus is to come up with a plan on how this idea can be achieved best, and to gather enough able hands to make it possible.
 
-This wiki will be updated regularly as we define more aspects, technical or otherwise, that are required to succeed in this endeavor. This homepage will be consistently updated to provide accurate and up-to-date resources about the project.
-
 This very wiki page is still a draft and is subject to change.
 
 
@@ -13,7 +11,9 @@ This very wiki page is still a draft and is subject to change.
 
 Our goal is to enable community-driven and community-governed Q&A.  We want to build a place for questions, a place for answers, a place for community.
 
-To do this, we'll build an open-source platform for Q&A sites and host an instance of it for interested communities.  We'll fund the effort by seeking donations, not by paywalls, and work with individual communities that want to join us on customizations to fit their needs.
+To do this, we'll build an open-source platform for Q&A sites and host an instance of it for interested communities.  On our instance, content will always be free and never hidden behind paywalls or subscription fees.  We'll seek donations to fund that instance, and when it comes time to create a legal entity, it will be non-profit so that shareholders' financial goals don't work against communities' interests.
+
+Every community is different and needs vary.  One size does not fit all, so our platform will be highly customizable.  We will work with individual communities that want to join to learn what they need and help them create it.
 
 [Requirements, under development](https://github.com/codidact/docs/wiki/Requirements:-MVP).
 
