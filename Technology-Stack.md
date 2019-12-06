@@ -9,4 +9,5 @@ Programming Language - secondary (client-side) | JavaScript | ECMA2018 |
 JavaScript Compiler | Babel | 7 | 
 Stylesheet Language | SCSS | | 
 Database Engine - primary | PostgreSQL | | 
+ORM Library / Framework | T.B.D. | | 
 
