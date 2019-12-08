@@ -32,7 +32,7 @@ Work on Codidact is distributed thusly:
 
 - [Discord](https://discord.gg/KEUQpdf), for casual chat -- we're trying to move artifacts out of there so nobody has to dig through Discord, and are archiving some old channels there
 
-See also: [organizational structure](https://github.com/codidact/docs/wiki/Organizational-Structure).
+See also: [technology stack](https://github.com/codidact/docs/wiki/Technology-Stack) and [organizational structure](https://github.com/codidact/docs/wiki/Organizational-Structure).
 
 
 # Project TODO list:
