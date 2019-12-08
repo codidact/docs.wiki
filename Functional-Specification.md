@@ -72,7 +72,7 @@ Search allows a user to enter text and/or tag names.  A search containing a tag 
 
 Codidact will provide static help content (for now) and static page-footer content.
 
-A place for meta discussions exists and is linked somewhere TBD.
+A way to hold meta discussions exists and is visible.
 
 ----
 
