@@ -11,7 +11,7 @@ A community has the following kinds of content:
 - Tag descriptions, one per tag, containing a short summary and an optional longer description.
 - User profiles, which provide access to all of a user's activity in that community and may contain personalization.  A user's questions, answers, and feedback link to the user profile.
 - Question lists, to enable browsing and seeing updates.  As with Stack Exchange, a user visiting the site sees a reverse-chronological list of questions with recent activity. Other sorting options are planned.
-- A place for meta discussion.
+- A place for meta discussion.  (This could be a special post type on the main site as opposed to a separate site -- TBD.)
 
 (There will be additional types of content in the future.  This list is for the MVP.)
 
