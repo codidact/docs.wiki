@@ -65,7 +65,11 @@ Questions, answers, and tag descriptions have affordances for the following:
 
 When flagging content, a user chooses a flag reason from a list or types custom text.  Flags are shown to moderators.  For flag-handling, see the moderation specification.  In the future, communities will be able to customize the built-in flag reasons.
 
-User login and account creation will be specified separately.
+User login and account creation will be specified separately.  
+
+Each user has a unique user number and a profile page.  The profile page includes a display name (defaults to user number) and an "about me" area (defaults to empty), both of which can be edited by the user.  The "about me" text has an edit history.  The profile page displays (non-editable) links to the user's posts, preferably with pagination.
+
+There will be a way for a user to associate an account on the corresponding Stack Exchange site for purposes of claiming imported content.
 
 Search allows a user to enter text and/or tag names.  A search containing a tag name returns only results using that tag.  Questions and answers are searchable.  (TBD: feedback too?)
 - *Intentionally not addressed: order of search results.*
@@ -82,7 +86,6 @@ Other specs alluded to here that need to be written:
 - privileges
 - rate limits
 - user login and account creation
-- user profile (page, editing, required info)
 - moderation
 - votes and scores
 - meta
