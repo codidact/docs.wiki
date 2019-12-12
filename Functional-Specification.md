@@ -25,9 +25,9 @@ Subsections (or sub-pages, as needed) will develop these functional areas in mor
 
 ## Web Interface (High-Level View)
 
-Each community has a URL of the form *community-name*.*instance-name*.TLD.
+Each community has a URL.
 
-Each community has a banner containing its name and optional graphic elements.  This banner appears on every page on that community's site.  Each community can customize its color set and CSS.
+Each community has a banner containing its name and optional graphic elements.  This banner appears on every page on that community's site.  Communities can make certain customizations (see below).
 
 The following are available on every page of a community:
   - help
@@ -77,6 +77,17 @@ Search allows a user to enter text and/or tag names.  A search containing a tag 
 Codidact will provide static help content (for now) and static page-footer content.
 
 A way to hold meta discussions exists and is visible.
+
+## Per-Community Customizations
+
+Each community can customize the following items.
+- URL (within the instance naming scheme)
+- banner graphic
+- color set and CSS
+- custom static notifications (like the professional-service disclaimers on some SE sites)
+
+We aspire to [other customizations](https://forum.codidact.org/t/community-customizations-beyond-design-css/301?u=cellio) post-MVP.
+
 
 ----
 
