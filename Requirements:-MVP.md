@@ -61,3 +61,10 @@ See: [[Technology-Stack]]
 ## Community building
 
 There will not be a formal community creation process in MVP. We will start with existing Stack Exchange communities for now. ([source](https://forum.codidact.org/t/community-creation-in-mvp/115/5?u=luap42))
+
+## Meta discussion communities ([source](https://forum.codidact.org/t/mvp-meta-site-concept/129/17?u=luap42))
+
+- We have meta sites for discussions about the community and the software. They either use a Q&A-based approach or a more discussion-oriented one.
+- We need to have instance-level discussions (network meta) and community-level (per-site meta) discussion sites.
+- The instance-level and the community-level meta discussion forums should be separate for now (*contentious point; decision based on like-score*)
+- Meta sites should be freely and easily accessible.
