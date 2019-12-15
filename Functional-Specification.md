@@ -63,7 +63,7 @@ Questions, answers, and tag descriptions have affordances for the following:
 - show edit history
 - flag
 
-When flagging content, a user chooses a flag reason from a list or types custom text.  Flags are shown to moderators.  For flag-handling, see the moderation specification.  In the future, communities will be able to customize the built-in flag reasons.
+When flagging content, a user chooses a flag reason from a list and can also add custom text.  Flags are shown to moderators.  For flag-handling, see the moderation specification.  In the future, communities will be able to customize the built-in flag reasons.
 
 User login and account creation will be specified separately.  
 
