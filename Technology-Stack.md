@@ -1,4 +1,4 @@
-This page lists all the technologies used in building Codidact
+This page lists all the technologies used to build Codidact.
 
 Category | Tool/Technology | Version  | Remarks
 ---------|-----------------|---------|---------
