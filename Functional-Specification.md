@@ -43,11 +43,11 @@ The question list presents, as the name implies, a list of questions that have b
 
 An individual question page shows:
 - in the question section: title, full question text, tags (as links), user name/link for the asker, timestamp
-- all answers with user name/link for their authors, timestamps, and answer scores
+- all answers with user name/link for their authors, timestamps, and numbers of upvotes and downvotes
 - for each post, access to the feedback feature (to be further specified separately)
-- for each post, a way to edit and a way to see edit history with timestamps
+- (see also: affordances for questions, answers, and tag descriptions)
 
-Answer order on a question page is determined by score.  Score is derived from votes in a manner to be determined (and specified separately).
+Answer order on a question page is determined by score.  Score is derived from votes in a manner to be determined (and specified separately).  Scores are not visible in the default UI.
 - *Intentionally omitted: anything about accepted answers.*
 
 A tag page shows the name of the tag, its short description (if present), its long description (if present), and a list of questions using that tag.  (*Ordered how?  Assume filters are not MVP.*)
@@ -56,7 +56,7 @@ A list of all tags with their short descriptions and links to tag pages is avail
 
 The "ask question" page allows a logged-in user to enter a question title, body, and tags, all of which are required.  (For restrictions on asking, see "privileges" and "rate limits" when they're written.)  An anonymous user visiting this page is prompted to log in or create an account.
 
-Question bodies, answers, and tag descriptions use CommonMark.  When creating or editing them, users have access to a preview of the rendered content.  (TBD: CommonMark for feedback (comments) too?  No preview, presumably.)
+Question bodies, answers, and tag descriptions use CommonMark.  When creating or editing them, users have access to a preview of the rendered content.  (TBD: subset of CommonMark for feedback (comments).)
 
 Questions, answers, and tag descriptions have affordances for the following:
 - edit (interacts with privileges)
@@ -69,10 +69,10 @@ User login and account creation will be specified separately.
 
 Each user has a unique user ID and a profile page.  The unique ID is always tied to the user, regardless of changes to display name.  The profile page includes a display name (defaults to user ID) and an "about me" area (defaults to empty), both of which can be edited by the user.  The "about me" text has an edit history.  The profile page displays (non-editable) links to the user's posts, preferably with pagination.
 
-There will be a way for a user to associate an account on the corresponding Stack Exchange site for purposes of claiming imported content.
+There is a way for a user to associate an account on the corresponding Stack Exchange site for purposes of claiming imported content.
 
 Search allows a user to enter text and/or tag names.  A search containing a tag name returns only results using that tag.  Questions and answers are searchable.  (TBD: feedback too?)
-- *Intentionally not addressed: order of search results.*
+- *Intentionally not addressed: order of search results, complex search, and/or/not.*
 
 Codidact will provide static help content (for now) and static page-footer content.
 
