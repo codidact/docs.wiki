@@ -102,5 +102,4 @@ Other specs alluded to here that need to be written:
 - moderation
 - votes and scores
 - meta
-- API
 - runtime environment (what does an instance need)
