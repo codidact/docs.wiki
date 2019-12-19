@@ -65,6 +65,8 @@ Questions, answers, and tag descriptions have affordances for the following:
 
 When flagging content, a user chooses a flag reason from a list and can also add custom text.  Flags are shown to moderators.  For flag-handling, see the moderation specification.  In the future, communities will be able to customize the built-in flag reasons.
 
+All pages that present lists (question list, list of users, list of tags, lists on profile pages, etc) use pagination.
+
 User login and account creation will be specified separately.  
 
 Each user has a unique user ID and a profile page.  The unique ID is always tied to the user, regardless of changes to display name.  The profile page includes a display name (defaults to user ID) and an "about me" area (defaults to empty), both of which can be edited by the user.  The "about me" text has an edit history.  The profile page displays (non-editable) links to the user's posts, preferably with pagination.
@@ -100,3 +102,5 @@ Other specs alluded to here that need to be written:
 - moderation
 - votes and scores
 - meta
+- API
+- runtime environment (what does an instance need)
