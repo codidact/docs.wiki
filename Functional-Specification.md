@@ -100,6 +100,6 @@ Other specs alluded to here that need to be written:
 - rate limits
 - user login and account creation
 - moderation
-- votes and scores
+- votes and scores ([proposal awaiting sign-off](https://forum.codidact.org/t/proposal-votes-scores-and-answer-order/385/19?u=cellio))
 - meta
 - runtime environment (what does an instance need)
