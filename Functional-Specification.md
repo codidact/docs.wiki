@@ -47,7 +47,7 @@ An individual question page shows:
 - for each post, access to the feedback feature (to be further specified separately)
 - (see also: affordances for questions, answers, and tag descriptions)
 
-Answer order on a question page is determined by score.  Score is derived from votes in a manner to be determined (and specified separately).  Scores are not visible in the default UI.
+Answer order on a question page is determined by score.  Score is derived from votes (see "Votes and Scores").  Scores are not visible in the default UI.
 - *Intentionally omitted: anything about accepted answers.*
 
 A tag page shows the name of the tag, its short description (if present), its long description (if present), and a list of questions using that tag.  (*Ordered how?  Assume filters are not MVP.*)
@@ -80,6 +80,21 @@ Codidact will provide static help content (for now) and static page-footer conte
 
 A way to hold meta discussions exists and is visible.
 
+
+## Votes and Scores
+
+For each answer we display raw upvotes and downvotes. This makes controversy visible.
+
+For each answer we compute a score thus: (upvotes + bonus + N) / (upvotes + downvotes + bonus + 2N). Scores are not directly displayed. Default N is 1 but is configurable per-site.
+
+We order answers by score, with newer answers winning ties.
+
+For questions older than (default) 6 months, new answers are labeled “new” and given a bonus in the scoring formula for the first (default) 7 days. This allows new answers to have more visibility when there are high-scoring answers present already. The amount of the bonus is TBD. All values are configurable per-site, including turning this feature off.
+
+(Early, but not required for MVP): a user, after voting, can choose to make that vote public. People viewing the answer can see that there were N public upvotes and M public downvotes, take some action to see who they came from, and decide how to weigh those people’s opinions.
+
+([Source](https://forum.codidact.org/t/proposal-votes-scores-and-answer-order/385/19?u=cellio))
+
 ## Per-Community Customizations
 
 Each community can customize the following items.
@@ -100,6 +115,5 @@ Other specs alluded to here that need to be written:
 - rate limits
 - user login and account creation
 - moderation
-- votes and scores ([proposal awaiting sign-off](https://forum.codidact.org/t/proposal-votes-scores-and-answer-order/385/19?u=cellio))
 - meta
 - runtime environment (what does an instance need)
