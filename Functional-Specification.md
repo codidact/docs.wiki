@@ -95,6 +95,8 @@ For questions older than (default) 6 months, new answers are labeled “new” a
 
 ([Source](https://forum.codidact.org/t/proposal-votes-scores-and-answer-order/385/19?u=cellio))
 
+## [User privileges/trust levels](https://github.com/codidact/docs/wiki/User-Privileges)
+
 ## Per-Community Customizations
 
 Each community can customize the following items.
@@ -119,9 +121,7 @@ License-compliant could mean importing only data that predates the latest questi
 Other specs alluded to here that need to be written:
 
 - feedback
-- privileges
 - rate limits
 - user login and account creation
-- moderation
 - meta
 - runtime environment (what does an instance need)
