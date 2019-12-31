@@ -6,10 +6,7 @@ Let's make sure we all agree, broadly, on what we're building.  This page is *id
 ## Questions and answers
 
 - On-site notifications of answers. Email can come later.
-- Questions and answers can include images *need to determine storage - i.e., local vs. 3rd-party like imgur*
-- [Tags](https://forum.codidact.org/t/categorizing-questions-with-tags/43/3) *For questions only (like SE) or also for answers?* *What process for creating tags?*
 - Some on-hold/reopen mechanism?  (We'll need this at some point, but is it MVP?) *Arguably at least some hold will be needed for the first time (probably day 1!) that a question gets posted that is messed-up-but-not-intentionally-bad/spam*.
-- Anybody can edit.  (Are edit reviews part of the MVP?) *Reviews and/or minimum reputation is likely needed to avoid garbage edits and newbie edit wars.*
 
 ## Site features
 
