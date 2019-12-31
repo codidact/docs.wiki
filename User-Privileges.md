@@ -64,8 +64,7 @@ This is the level of trust for those wishing to become moderators - trial modera
 * At least **250** successful reviews completed, with at least two categories having at least **50** each.
 
 **New Perks:**
-* May temporarily [lock](https://forum.codidact.org/t/moderator-tools-mvp/235/11).
-* May temporarily freeze posts, holding vote counts in place.
+* May temporarily [lock](https://forum.codidact.org/t/moderator-tools-mvp/235/11) posts.
 * May soft-delete posts.
 
 
