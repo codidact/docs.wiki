@@ -5,7 +5,7 @@ _Draft in progress._
 Codidact is a web-based Q&A platform with similarities to Stack Exchange.  A Codidact instance (a "network") hosts one or more communities (or "sites").  A community has a topic area, which might be broader (like programming) or narrower (like chess).  Decisions about community content and governance will be resolved separately; the functional spec focuses on platform capabilities.
 
 A community has the following kinds of content:
-- Questions, which must have one or more tags (which link to tag descriptions).  Intentionally omitted: question score.
+- Questions, which must have one or more tags (which link to tag descriptions).
 - Answers, which are attached to (and responses to) questions.  Answers are sorted based on scores to place the most-supported answers at the top.
 - Feedback, which can be attached to questions or answers.
 - Tag descriptions, one per tag, containing a short summary and an optional longer description.
