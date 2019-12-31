@@ -9,6 +9,7 @@ Posts:
 - We will allow posts to be closed and deleted; details of closure TBD. ([source](https://forum.codidact.org/t/mvp-proposal-quality-control/41/6))
 - We should develop and maintain an editing culture. ([source](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/24))
 - We will support CommonMark. ([source](https://forum.codidact.org/t/question-answer-markup-and-editor/69/4?u=cellio))
+- We will support image uploading. ([source](https://forum.codidact.org/t/mvp-image-uploading/113/15?u=cellio))
 
 Tags ([source](https://forum.codidact.org/t/categorizing-questions-with-tags/43/6?u=cellio)):
 - Each question has 1–5 tags.
