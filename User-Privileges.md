@@ -24,7 +24,7 @@ A level of trust for new members.
 * At least **1** well-received (Wilson score above 0.5) question or answer.
 
 **New Perks:**
-* May post N questions/answers per day, where N is the number of well-received questions/answers they have + 3.  (+3 because that's the baseline you get at level 0 and the limit shouldn't go down.)
+* May post N questions per day, where N is the number of well-received questions they have + 3.  (+3 because that's the baseline you get at level 0 and the limit shouldn't go down.)
 * May upvote.
 * May suggest edits.
 * May raise flags.
