@@ -11,7 +11,7 @@ We aspire to create software that is as accessible as possible, including locali
 ## Current Focus: Minimum Viable Product (MVP)
 
 - [Requirements](https://github.com/codidact/docs/wiki/Requirements:-MVP) 
-- [Functional specification]((https://github.com/codidact/docs/wiki/Functional-Specification)
+- [Functional specification](https://github.com/codidact/docs/wiki/Functional-Specification)
 - [Forum discussions](https://forum.codidact.org/) -- of particular note is the MVP tag.  Help us prioritize and refine feature ideas!  All are welcome.
 
 For actual development: 
