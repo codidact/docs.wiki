@@ -19,7 +19,7 @@ For actual development:
 - [Coding standards](https://forum.codidact.org/t/psa-please-review-our-coding-standards-before-we-can-start-coding/508)
 - [Co-Design CSS framework](https://design.codidact.org/)
 - [Technology stack](https://github.com/codidact/docs/wiki/Technology-Stack)
-- Database schema is currently being [discussed on the forum](https://forum.codidact.org/t/schema-proposal-round-4/526?u=cellio)
+- Database schema is currently being [discussed on the forum](https://forum.codidact.org/t/schema-discussions/533)
 
 
 We have a [Discord server](https://discord.gg/KEUQpdf) for casual chat.  Please bring conversations that require broader input to the forum.  We're trying to move artifacts out of there so nobody has to dig through Discord, and are archiving some old channels there.
