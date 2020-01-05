@@ -1,15 +1,6 @@
 # Welcome to the Codidact wiki!
 
-This project was created to coordinate and keep track of current efforts by a group of (mostly unsatisfied) users of Stack Overflow and the Stack Exchange Network to develop an alternative to these platforms.
-
-The group first gathered on 2019-10-16 over an off-site online chat system. Our preliminary focus is to come up with a plan on how this idea can be achieved best, and to gather enough able hands to make it possible.
-
-This very wiki page is still a draft and is subject to change.
-
-
-# The Elevator Pitch
-
-Our goal is to enable community-driven and community-governed Q&A.  We want to build a place for questions, a place for answers, a place for community.
+Our goal is to enable community-driven and community-governed high-quality Q&A.  We want to build a place for questions, a place for answers, a place for community.  We'll learn from our experiences on other platforms, both the positive lessons and the negative ones, and do our best to build a platform that puts communities first and focuses on quality.
 
 To do this, we'll build an open-source platform for Q&A sites and host an instance of it for interested communities.  On our instance, content will always be free and never hidden behind paywalls or subscription fees.  We'll seek donations to fund that instance, and when it comes time to create a legal entity, it will be non-profit so that shareholders' financial goals don't work against communities' interests.
 
@@ -17,36 +8,31 @@ Every community is different and needs vary.  One size does not fit all, so our 
 
 We aspire to create software that is as accessible as possible, including localization.
 
-[Requirements, under development](https://github.com/codidact/docs/wiki/Requirements:-MVP).
+## Current Focus: Minimum Viable Product (MVP)
+
+- [Requirements](https://github.com/codidact/docs/wiki/Requirements:-MVP) 
+- [Functional specification]((https://github.com/codidact/docs/wiki/Functional-Specification)
+- [Forum discussions](https://forum.codidact.org/) -- of particular note is the MVP tag.  Help us prioritize and refine feature ideas!  All are welcome.
+
+For actual development: 
+- [GitHub](https://github.com/codidact)
+- [Coding standards](https://forum.codidact.org/t/psa-please-review-our-coding-standards-before-we-can-start-coding/508)
+- [Co-Design CSS framework](https://design.codidact.org/)
+- [Technology stack](https://github.com/codidact/docs/wiki/Technology-Stack)
+- Database schema is currently being [discussed on the forum](https://forum.codidact.org/t/schema-proposal-round-4/526?u=cellio)
 
 
-# Getting Involved
+We have a [Discord server](https://discord.gg/KEUQpdf) for casual chat.  Please bring conversations that require broader input to the forum.  We're trying to move artifacts out of there so nobody has to dig through Discord, and are archiving some old channels there.
 
-The best way to get involved with this project is to jump into the [forum](https://forum.codidact.org/).  Of particular note is the MVP tag.  Help us prioritize and refine feature ideas!  All are welcome.
+Who are we?  Lots of folks, many of whom are dissatisfied Stack Exchange moderators and users.  See also: [organizational structure](https://github.com/codidact/docs/wiki/Organizational-Structure).
 
-Work on Codidact is distributed thusly:
-
-- the [forum](https://forum.codidact.org/), for working out ideas, talking about use cases, building consensus, etc
-
-- [GitHub](https://github.com/codidact), for actual development
-
-- [Discord](https://discord.gg/KEUQpdf), for casual chat -- we're trying to move artifacts out of there so nobody has to dig through Discord, and are archiving some old channels there
-
-See also: [technology stack](https://github.com/codidact/docs/wiki/Technology-Stack) and [organizational structure](https://github.com/codidact/docs/wiki/Organizational-Structure).
+We share many goals and some people with another project you might want to know about: [TopAnswers](https://topanswers.xyz/).
 
 
 # Project TODO list:
 
-* Decide on whether to use a frontend framework and if so, which one.
-
-* Decide on site structure, i.e our own approach to a Q&A system.
-
-* Agree on a set of architectural and code style guidelines in written form.
-
 * Settle on a license for the software.
-
-* Coordinate everyone's general attributions and roles, and begin development.
 
 * Decide on the community management approach.
 
-* Decide on which site(s) to replicate first.
+* Decide on which site(s) to build first.
