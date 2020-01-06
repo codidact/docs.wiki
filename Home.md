@@ -20,6 +20,7 @@ For actual development:
 - [Co-Design CSS framework](https://design.codidact.org/)
 - [Technology stack](https://github.com/codidact/docs/wiki/Technology-Stack)
 - Database schema is currently being [discussed on the forum](https://forum.codidact.org/t/schema-discussions/533)
+- Core software is licensed AGPL v3 ([source](https://forum.codidact.org/t/what-software-license-should-we-use/205/29?u=cellio))
 
 
 We have a [Discord server](https://discord.gg/KEUQpdf) for casual chat.  Please bring conversations that require broader input to the forum.  We're trying to move artifacts out of there so nobody has to dig through Discord, and are archiving some old channels there.
@@ -30,8 +31,6 @@ We share many goals and some people with another project you might want to know 
 
 
 # Project TODO list:
-
-* Settle on a license for the software.
 
 * Decide on the community management approach.
 
