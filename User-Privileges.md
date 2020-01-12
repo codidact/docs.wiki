@@ -56,9 +56,10 @@ The first level of moderation, intended for experienced users who are ready to d
 *There was discussion somewhere of an either/or approach to flags and edits, but I can't find it right now.*
 
 **New Perks:**
-* Ability to vote-to-close directly, rather than simply flagging.
-* Ability to edit directly, without review.
-* Ability to review suggested edits and flags.
+* May vote-to-close directly, rather than simply flagging.
+* May edit directly, without review.
+* May review suggested edits and flags.
+* May create tags.
 * May protect posts from being answered by any TL0s.  (*Note: protection is not yet MVP.*)
 
 
