@@ -123,5 +123,5 @@ Other specs alluded to here that need to be written:
 - feedback
 - rate limits
 - user login and account creation
-- meta
+- meta ([proposal](https://forum.codidact.org/t/proposal-meta-and-discussion-posts/451/11?u=cellio))
 - runtime environment (what does an instance need)
