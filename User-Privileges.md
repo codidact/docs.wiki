@@ -15,7 +15,7 @@ This is the level of trust for brand new users. Contains a "new contributor" lab
 * May post any number of answers, but no more often than one every **15** minutes.
 * May comment infinitely on own questions/answers.
 * May upvote answers to own questions.
-* May flag answers and comments on their posts, but have no more than three pending flags in two days.
+* May flag answers and comments on their posts, but have no more than **3** pending flags in two days.
 
 (See [these suggestions](https://forum.codidact.org/t/mvp-proposal-user-trust-and-reward-system/114/62?u=cellio) on messaging about rate limits.)
 
