@@ -30,7 +30,7 @@ A level of trust for new members.
 * May post N questions per day, where N is the number of well-received questions or answers already posted, but at least 5.  (Set a minimum so there's an increase from the previous level.)
 * May upvote.
 * May suggest edits.
-* May raise flags.
+* May raise flags anywhere.
 * May post up to **10** comments per day on other people's questions/answers.
 
 
@@ -45,13 +45,15 @@ The standard level of trust for most users on the site.
 * May downvote.
 
 
-## Trust Level 3 - Constable
-The first level of moderation, intended for those who have an interest in moderating the site but not much time to do so.
+## Trust Level 3 
+The first level of moderation, intended for experienced users who are ready to do more curation.
 
 **Requirements:**
 * At least **50** accepted flags.
 * At least **50** accepted edits.
 * At least **15** well-received questions/answers.
+
+*There was discussion somewhere of an either/or approach to flags and edits, but I can't find it right now.*
 
 **New Perks:**
 * Ability to vote-to-close directly, rather than simply flagging.
@@ -61,7 +63,7 @@ The first level of moderation, intended for those who have an interest in modera
 
 
 ## Trust Level 4 - Deputy
-This is the level of trust for those wishing to become moderators - trial moderators, if you will.
+This level adds moderation capabilities.
 
 **Requirements:**
 * At least **250** successful reviews completed, with at least two categories having at least **50** each.
@@ -80,6 +82,7 @@ Full moderators receive trust level 5, but may lose it upon becoming inactive.
 
 **New Perks:**
 * May permanently lock posts.
+* May soft-delete comments.
 * May suspend specific permissions for users.
 * May send private messages to users.
 * May annotate users (to record information relevant for future moderation decisions).
