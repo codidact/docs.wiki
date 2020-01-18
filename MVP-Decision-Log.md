@@ -42,7 +42,6 @@ _This also does not try to capture the DB schema & setup debates from the forum.
 * [Tags](https://forum.codidact.org/t/categorizing-questions-with-tags/43/6?u=helmar)
     * 1-5 tags per question
     * Tag names are alphanumerics and a few punctuation signs.
-    * Each tag has an optional text description. (Wiki is not required for MVP but nice to have.)
     * Anybody with a certain privilege can create a tag.
     * Anybody with a certain privilege can edit tag descriptions.
     * People can browse the list of tags.
@@ -68,6 +67,8 @@ _This also does not try to capture the DB schema & setup debates from the forum.
     * Out by conflicting with simpler MVP definition (s.a.)
 * [Printable Pages](https://forum.codidact.org/t/mvp-printable-pages/110/6)
     * We don't break it on purpose but there's no focus on it.
+* Tags
+    * [Each tag has an optional text description.](https://forum.codidact.org/t/categorizing-questions-with-tags/43/6?u=helmar)
 * [User Profiles Avatars]((https://forum.codidact.org/t/user-public-profiles-in-mvp/44/21)
     * [By affiliation out: Avatar Picture Host Discussion](https://forum.codidact.org/t/user-avatars-should-be-hosted-on-official-image-server-and-not-hotlink-to-external-services/349)
 
