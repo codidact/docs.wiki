@@ -3,9 +3,9 @@
 This is not another functional specification.
 This just gathers the in/out decisions as well as links to open issues.
 
-_Remark: I gathered decisions regarding features, e.g. what does Codidact do and regarding the tech stack, not smaller stuff (e.g. snake case vs camel case of variables or stuff) even if that was MVP tagged.
+_Remark: I gathered decisions regarding features, e.g. what does Codidact do and regarding the tech stack, not smaller stuff (e.g. snake case vs camel case of variables or stuff) even if that was MVP tagged._
 
-This also does not try to capture the DB schema & setup debates from the forum._
+_This also does not try to capture the DB schema & setup debates from the forum._
 
 ## MVP — What's in
 
