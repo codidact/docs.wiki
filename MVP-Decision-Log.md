@@ -9,8 +9,6 @@ _This also does not try to capture the DB schema & setup debates from the forum.
 
 ## MVP — What's in
 
-* Authentication & Base Authorization
-    - 2 Roles
 * [Comments exist](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/25?u=helmar)
     * Comments are threaded
 * Community Sites
