@@ -9,8 +9,6 @@ _This also does not try to capture the DB schema & setup debates from the forum.
 
 ## MVP — What's in
 
-* Ask Functionality
-* Answer Functionality
 * Authentication & Base Authorization
     - 2 Roles
 * [Comments exist](https://forum.codidact.org/t/mvp-proposal-requests-for-clarifications-and-feedback/39/25?u=helmar)
@@ -23,11 +21,6 @@ _This also does not try to capture the DB schema & setup debates from the forum.
         * Implicit decision: There are Help/FAQ pages in MVP
 * [Cookie Usage](https://forum.codidact.org/t/mvp-cookie-policy/196/8)
     * Restrictive and not used for nasty stuff
-* Landing Page
-* List of Questions
-
-
-* Legal Disclaimers
 * [Metas](https://forum.codidact.org/t/mvp-meta-site-concept/129/17)
     * We have meta sites for discussions about the community and the software. They either use a Q&A-based approach or a more discussion-oriented one.
     * We need to have instance-level discussions (network meta) and community-level (per-site meta) discussion sites.
