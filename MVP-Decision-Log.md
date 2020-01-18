@@ -81,7 +81,13 @@ _This also does not try to capture the DB schema & setup debates from the forum.
         * [Follow Up](https://forum.codidact.org/t/proposed-changes-to-the-trust-level-system/536/35?u=helmar)
         * The linked forum post is now in the [functional spec](https://github.com/codidact/docs/wiki/User-Privileges)
         * However, neither forum does not provide insight into what should be considered MVP
-        Furthermore these trust levels bring tons of implicit requirements that are so far not within the MVP.        
+        Furthermore these trust levels bring tons of implicit requirements that are so far not within the MVP.     
+* [Post Order](https://forum.codidact.org/t/proposal-votes-scores-and-answer-order/385/19?u=helmar)
+    * For each answer we display raw upvotes and downvotes. This makes controversy visible.
+    * For each answer we compute a score thus: (upvotes + bonus + N) / (upvotes + downvotes + bonus + 2N). Scores are not directly displayed. Default N is 1 but is configurable per-site.
+    * We order answers by score, with newer answers winning ties.
+    * For questions older than (default) 6 months, new answers are labeled “new” and given a bonus in the scoring formula for the first (default) 7 days. This allows new answers to have more visibility when there are high-scoring answers present already. The amount of the bonus is TBD. All values are configurable per-site, including turning this feature off.
+    * _There's discussion ongoing in the forum after the proposal was posted._   
 
 ## MVP — Open
 
