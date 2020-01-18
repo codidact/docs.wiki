@@ -89,10 +89,14 @@ _This also does not try to capture the DB schema & setup debates from the forum.
     * For questions older than (default) 6 months, new answers are labeled “new” and given a bonus in the scoring formula for the first (default) 7 days. This allows new answers to have more visibility when there are high-scoring answers present already. The amount of the bonus is TBD. All values are configurable per-site, including turning this feature off.
     * _There's discussion ongoing in the forum after the proposal was posted._   
 
-## MVP — Open
-
+## MVP — Open (One or the other) — "We need a direction, which do we pick?"
 * [Authentication](https://forum.codidact.org/t/user-authentication-methods-in-mvp/46)
     * [Suggestion: ASP.NET Core Identity](https://forum.codidact.org/t/what-kind-of-authorization-framework-library-should-we-use/642)
+* [Licensing of Content](https://forum.codidact.org/t/mvp-support-for-multiple-content-licenses/313)
+* [URL Schemata](https://forum.codidact.org/t/what-should-be-the-url-pattern-for-communities/650/24)
+
+## MVP — Open (In/Out) — "Do we really need that now?"
+
 * [Breadth of Notifications](https://forum.codidact.org/t/mvp-notifications/146)
     * [Another one](https://forum.codidact.org/t/what-kinds-of-notifications-are-mvp/487)
 * [Community Customization beyond CSS/Design](https://forum.codidact.org/t/community-customizations-beyond-design-css/301)
@@ -102,7 +106,6 @@ _This also does not try to capture the DB schema & setup debates from the forum.
 * [Degree of Mobile & Accessibility support](https://forum.codidact.org/t/design-constraints-in-mvp-mobile-and-accessible/163)
 * [Draft Posts](https://forum.codidact.org/t/do-we-want-draft-posts/500)
 * [Image Uploading](https://forum.codidact.org/t/mvp-image-uploading/113/6)
-* [Licensing of Content](https://forum.codidact.org/t/mvp-support-for-multiple-content-licenses/313)
 * [Localization](https://forum.codidact.org/t/please-bake-in-localization-from-the-beginning/605/31)
     * Current idea: No focus but trying to enable it down the line
 * [MathJax](https://forum.codidact.org/t/should-we-have-mathjax-in-mvp/298/15)
@@ -115,4 +118,3 @@ _This also does not try to capture the DB schema & setup debates from the forum.
     * This wants to go beyond up/down for questions
 * [Requirements and Mechanics of Downvotes](https://forum.codidact.org/t/requirements-and-costs-of-downvoting/258/27)
 * [Unlocking Upvote Privilege](https://forum.codidact.org/t/unlocking-the-upvote-privilege/257)
-* [URL Schemata](https://forum.codidact.org/t/what-should-be-the-url-pattern-for-communities/650/24)
