@@ -9,5 +9,5 @@ Programming Language - secondary (client-side) | JavaScript | ECMA2018 |
 JavaScript Compiler | Babel | 7 | 
 Stylesheet Language | SCSS | | 
 Database Engine - primary | PostgreSQL | 12.x | 
-ORM Library / Framework | Entity Framework Core | | 
+ORM Library / Framework | Entity Framework Core | 3.1.1+ | 
 
