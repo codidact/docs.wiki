@@ -18,3 +18,13 @@ To define a category, one must specify:
 4. A site allows users to post work for review or critique.  The critique category uses the discussion post type only -- no questions with answers, just posts with feedback (comments).  Tags for critiques are separate from main tags.
 
 5. A site has a collection of canonical posts on important topics.  They are collected in a "wiki" category, which accepts only article post types.  The category uses the same tag set as main.
+
+## Meta
+
+Meta is a category.
+
+The meta area (question list), meta posts, and meta tags have clear visual differences from main-site analogues.
+
+There is a clear way to make a meta post. This could be a separate “ask on meta” affordance or a choice on the “ask question” page or something else.  Encouraged: in addition to any other affordances, plan for an "ask on meta about this question" link from main-site questions (to make it easier for people to ask, e.g., why this question was closed).
+
+Meta posts use a tag set that is separate from the main-site tag set.
