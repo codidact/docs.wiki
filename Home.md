@@ -8,6 +8,10 @@ Every community is different and needs vary.  One size does not fit all, so our 
 
 We aspire to create software that is as accessible as possible, including localization.
 
+## Announcements
+
+If you are here because you want to *use* Codidact rather than being part of the team that's building the platform, you might want to sign up for our announcements mailing list: **announcements-subscribe@codidact.org**.  We'll send email to that list when there are major milestones and when any new community launches.  You can also follow us on Twitter: [@CodidactQA](https://twitter.com/CodidactQA).
+
 ## Current Focus: Minimum Viable Product (MVP)
 
 - [Requirements](https://github.com/codidact/docs/wiki/Requirements:-MVP) 
