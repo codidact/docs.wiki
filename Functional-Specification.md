@@ -7,13 +7,14 @@ Codidact is a web-based Q&A platform with similarities to Stack Exchange.  A Cod
 A community has the following kinds of content:
 - Questions, which must have one or more tags (which link to tag descriptions).
 - Answers, which are attached to (and responses to) questions.  Answers are sorted based on scores to place the most-supported answers at the top.
-- Feedback, which can be attached to questions or answers.
+- Feedback (comments), which can be attached to questions or answers.
 - Tag descriptions, one per tag, containing a short summary and an optional longer description.
 - User profiles, which provide access to all of a user's activity in that community and may contain personalization.  A user's questions, answers, and feedback link to the user profile.
 - Question lists, to enable browsing and seeing updates.  As with Stack Exchange, a user visiting the site sees a reverse-chronological list of questions with recent activity. Other sorting options are planned.
-- A place for meta discussion.  (This could be a special post type on the main site as opposed to a separate site -- TBD.)
 
 (There will be additional types of content in the future.  This list is for the MVP.)
+
+A site has customizable *categories*.  A category has a list of posts (like the main questions list) and clear navigation in/out.  (One implementation would be "tabs" on the main site for "main", "meta", "blog", etc.)  Meta is a category, not a separate post type.
 
 To participate, a user must have and log into an account.  Core user actions include asking questions, answering questions, providing feedback, voting, and editing questions, answers, and tag descriptions.  Some actions are restricted until a user earns corresponding privileges.  Privileges are earned through community activity.
 
@@ -33,7 +34,7 @@ The following are available on every page of a community:
   - help
   - login controls: sign in / register (if logged out), sign out (if logged in)
   - link to current user's profile (if logged in)
-  - link to question list
+  - links to all categories -- main question list, meta, and any others
   - ask question
   - search
   - "the usual footer stuff", TBD (legal, contact, etc)
