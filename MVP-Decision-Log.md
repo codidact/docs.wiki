@@ -59,7 +59,7 @@ _This also does not try to capture the DB schema & setup debates from the forum.
 * [Printable Pages](https://forum.codidact.org/t/mvp-printable-pages/110/6)
     * We don't break it on purpose but there's no focus on it.
 * Tags
-    * [Each tag has an optional text description.](https://forum.codidact.org/t/categorizing-questions-with-tags/43/6?u=helmar)
+    * [Tag Wikis.](https://forum.codidact.org/t/categorizing-questions-with-tags/43/6?u=helmar)
 * [User Profiles Avatars]((https://forum.codidact.org/t/user-public-profiles-in-mvp/44/21)
     * [By affiliation out: Avatar Picture Host Discussion](https://forum.codidact.org/t/user-avatars-should-be-hosted-on-official-image-server-and-not-hotlink-to-external-services/349)
 
