@@ -96,6 +96,8 @@ For questions older than (default) 6 months, new answers are labeled “new” a
 
 ([Source](https://forum.codidact.org/t/proposal-votes-scores-and-answer-order/385/19?u=cellio))
 
+## [Categories](https://github.com/codidact/docs/wiki/Categories)
+
 ## [User privileges/trust levels](https://github.com/codidact/docs/wiki/User-Privileges)
 
 ## Per-Community Customizations
