@@ -28,3 +28,22 @@ The meta area (question list), meta posts, and meta tags have clear visual diffe
 There is a clear way to make a meta post. This could be a separate “ask on meta” affordance or a choice on the “ask question” page or something else.  Encouraged: in addition to any other affordances, plan for an "ask on meta about this question" link from main-site questions (to make it easier for people to ask, e.g., why this question was closed).
 
 Meta posts use a tag set that is separate from the main-site tag set.
+
+Meta by default permits top-level post types of "question" and (when available) "discussion".
+
+([Source](https://forum.codidact.org/t/proposal-meta-and-discussion-posts/451/11?u=cellio))
+
+
+## Discussion post type (not MVP)
+
+(Putting this here for reference.)
+
+A discussion is a top-level post (like a question), but the only supported responses are comments (which will be threaded, same as elsewhere).
+
+Comments on discussion posts will not be as aggressively collapsed as on questions and answers. (Ideally comments are expanded by default unless there’s a ridiculously large number.)
+
+A discussion can be resolved by either the author or a moderator. Resolving a discussion adds an answer in which the resolver describes the resolution.
+
+Discussion posts must be meta posts.
+
+([Source](https://forum.codidact.org/t/proposal-meta-and-discussion-posts/451/11?u=cellio))
