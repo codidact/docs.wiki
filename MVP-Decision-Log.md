@@ -62,6 +62,8 @@ _This also does not try to capture the DB schema & setup debates from the forum.
     * [Tag Wikis.](https://forum.codidact.org/t/categorizing-questions-with-tags/43/6?u=helmar)
 * [User Profiles Avatars]((https://forum.codidact.org/t/user-public-profiles-in-mvp/44/21)
     * [By affiliation out: Avatar Picture Host Discussion](https://forum.codidact.org/t/user-avatars-should-be-hosted-on-official-image-server-and-not-hotlink-to-external-services/349)
+* Badges
+    * [Open badges](https://forum.codidact.org/t/would-it-be-interesting-to-have-open-badges/732?u=cellio)
 
 ## Codidact — What's out? — "Not ever"
 
