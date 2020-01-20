@@ -19,11 +19,9 @@ _This also does not try to capture the DB schema & setup debates from the forum.
         * Implicit decision: There are Help/FAQ pages in MVP
 * [Cookie Usage](https://forum.codidact.org/t/mvp-cookie-policy/196/8)
     * Restrictive and not used for nasty stuff
-* [Metas](https://forum.codidact.org/t/mvp-meta-site-concept/129/17)
-    * We have meta sites for discussions about the community and the software. They either use a Q&A-based approach or a more discussion-oriented one.
-    * We need to have instance-level discussions (network meta) and community-level (per-site meta) discussion sites.
-    * The instance-level and the community-level meta discussion forums should be separate for now (contentious point; decision based on like-score)
-    * Meta sites should be freely and easily accessible.
+* [Metas](https://github.com/codidact/docs/wiki/Categories)
+    * Meta will not be separate sites.
+    * Each community will start with a meta category with the enabled post types question and answer.
 * [Post Deletion, Closure](https://forum.codidact.org/t/mvp-proposal-quality-control/41/7)
     * Details of Closure & Deletion unclear
 * [Post Voting](https://forum.codidact.org/t/mvp-proposal-quality-control/41/7)
