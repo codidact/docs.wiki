@@ -4,7 +4,7 @@ Every site will have at least two categories: "main" (needs better naming) and m
 
 To define a category, one must specify:
 - name (this is the name to be shown in the UI)
-- permitted types of top-level posts (question, discussion, article (blog post), etc)
+- permitted types of top-level posts (question, discussion, article (blog post), etc) -- note that for MVP we have not defined these additional post types and question is the only option initially
 - tag set to use (same as main or category-specific)
 
 ## Use cases
