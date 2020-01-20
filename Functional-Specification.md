@@ -123,8 +123,7 @@ License-compliant could mean importing only data that predates the latest questi
 
 Other specs alluded to here that need to be written:
 
-- feedback
+- feedback (comments)
 - rate limits
-- user login and account creation
-- meta ([proposal](https://forum.codidact.org/t/proposal-meta-and-discussion-posts/451/11?u=cellio))
+- user login and account creation (we will host our own instance of some off-the-shelf authentication thing)
 - runtime environment (what does an instance need)
