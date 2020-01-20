@@ -26,7 +26,7 @@ Subsections (or sub-pages, as needed) will develop these functional areas in mor
 
 ## Web Interface (High-Level View)
 
-Each community has a URL.
+Each community has a URL.  ([More about URLs coming soon](https://forum.codidact.org/t/what-should-be-the-url-pattern-for-communities/650/37?u=cellio.)
 
 Each community has a banner containing its name and optional graphic elements.  This banner appears on every page on that community's site.  Communities can make certain customizations (see below).
 
