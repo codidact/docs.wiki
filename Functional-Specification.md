@@ -41,8 +41,7 @@ The following are available on every page of a community:
 
 ### Question pages
 
-The **question list** presents, as the name implies, a list of questions that have been asked.  Each item in the list shows the title of the question, its tags, and how many answers it has.  The title links to the question page and each tag links to its tag page.  By default questions are presented in reverse-chronological order of last modification time.  (In the future other ways of sorting and filtering will be possible.)  The view presents a reasonably-sized list of questions and provides a way to see more.
-- *Intentionally omitted: question score, pending decisions about whether/how questions are scored.*
+The **question list** presents, as the name implies, a list of questions that have been asked.  Each item in the list shows the title of the question, its tags, its votes (up/down), and how many answers it has.  The title links to the question page and each tag links to its tag page.  By default questions are presented in reverse-chronological order of last modification time.  (In the future other ways of sorting and filtering will be possible.)  The view presents a reasonably-sized list of questions and provides a way to see more.
 
 An **individual question page** shows:
 - in the question section: title, full question text, tags (as links), user name/link for the asker, timestamp
