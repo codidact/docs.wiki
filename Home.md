@@ -1,8 +1,8 @@
 # Welcome to the Codidact wiki!
 
-Our goal is to enable community-driven and community-governed high-quality Q&A.  We want to build a place for questions, a place for answers, a place for community.  We'll learn from our experiences on other platforms, both the positive lessons and the negative ones, and do our best to build a platform that puts communities first and focuses on quality.
+Our goal is to enable communities of shared interests to come together and manage for themselves how they pool, share, and teach their collective knowledge.  Questions and answers are central, but Codidact is more than just Q&A.  We'll learn from our experiences on other platforms, both the positive lessons and the negative ones, and do our best to build a platform that puts communities first and focuses on quality.
 
-To do this, we'll build an open-source platform for Q&A sites and host an instance of it for interested communities.  On our instance, content will always be free and never hidden behind paywalls or subscription fees.  We'll seek donations to fund that instance, and when it comes time to create a legal entity, it will be non-profit so that shareholders' financial goals don't work against communities' interests.
+To do this, we'll build an open-source platform and host an instance of it for interested communities.  On our instance, content will always be free and never hidden behind paywalls or subscription fees.  We'll seek donations to fund that instance, and when it comes time to create a legal entity, it will be non-profit so that shareholders' financial goals don't work against communities' interests.
 
 Every community is different and needs vary.  One size does not fit all, so our platform will be highly customizable.  We will work with individual communities that want to join to learn what they need and help them create it.
 
