@@ -1,5 +1,3 @@
-# Use cases template
-
 For those new to use cases please read this for introduction:
  - https://www.usability.gov/how-to-and-tools/methods/use-cases.html
 
