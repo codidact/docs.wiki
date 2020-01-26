@@ -10,7 +10,9 @@ We aspire to create software that is as accessible as possible, including locali
 
 ## Announcements
 
-If you are here because you want to *use* Codidact rather than being part of the team that's building the platform, you might want to sign up for our announcements mailing list: **announcements-subscribe@codidact.org**.  We'll send email to that list when there are major milestones and when any new community launches.  You can also follow us on Twitter: [@CodidactQA](https://twitter.com/CodidactQA).
+If you are here because you want to *use* Codidact rather than being part of the team that's building the platform, you might want to sign up for our announcements mailing list.  Send email to **announcements-subscribe@codidact.org**.  The system will reply with a confirmation message; reply to that to complete your subscription.
+
+We'll send email to the announcement list list when there are major milestones and when any new community launches.  You can also follow us on Twitter: [@CodidactQA](https://twitter.com/CodidactQA).
 
 ## Current Focus: Minimum Viable Product (MVP)
 
