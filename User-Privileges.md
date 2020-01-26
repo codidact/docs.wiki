@@ -9,7 +9,7 @@ All changes to trust levels are logged.
 
 
 ## Trust Level 0
-This is the level of trust for brand new users. Contains a "new contributor" label.
+This is the level of trust for brand new users. Not MVP: Contains a "new contributor" label.
 
 * May post **3** questions per day, but no more often than one every **60** minutes.
 * May post any number of answers, but no more often than one every **15** minutes.
