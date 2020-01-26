@@ -8,7 +8,7 @@ A community has the following kinds of content:
 - Questions, which must have one or more tags (which link to tag descriptions).
 - Answers, which are attached to (and responses to) questions.  Answers are sorted based on scores to place the most-supported answers at the top.
 - Feedback (comments), which can be attached to questions or answers.
-- Tag descriptions, one per tag (short text, no markdown).
+- Tag descriptions, one per tag (short text, not a full wiki like on SE).
 - User profiles, which provide access to all of a user's activity in that community and may contain personalization.  A user's questions, answers, and feedback link to the user profile.
 - Question lists, to enable browsing and seeing updates.  As with Stack Exchange, a user visiting the site sees a reverse-chronological list of questions with recent activity. Other sorting options are planned.
 
@@ -57,6 +57,8 @@ Answer order on a question page is determined by score.  Score is derived from v
 A **tag page** shows the name of the tag, its short description (if present), and a list of questions using that tag in an unspecified order.  (Assume filters are not MVP.)
 
 A list of all tags with their short descriptions and links to tag pages is available.  (*And needs to be linked somewhere appropriate.*)
+
+Proposed: tag descriptions have the same markdown and length limitations as comments (so you can have links but the text is still fairly short).
 
 ### Asking, and question misc.
 
