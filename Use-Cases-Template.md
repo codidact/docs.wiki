@@ -7,11 +7,7 @@ For those new to use cases please read this for introduction:
 
 **Name**
 
----
-
 **Actor**
-
----
 
 **Main flow**
 ```
