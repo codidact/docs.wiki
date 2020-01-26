@@ -8,7 +8,7 @@ A community has the following kinds of content:
 - Questions, which must have one or more tags (which link to tag descriptions).
 - Answers, which are attached to (and responses to) questions.  Answers are sorted based on scores to place the most-supported answers at the top.
 - Feedback (comments), which can be attached to questions or answers.
-- Tag descriptions, one per tag, containing a short summary and an optional longer description.
+- Tag descriptions, one per tag (short text, no markdown).
 - User profiles, which provide access to all of a user's activity in that community and may contain personalization.  A user's questions, answers, and feedback link to the user profile.
 - Question lists, to enable browsing and seeing updates.  As with Stack Exchange, a user visiting the site sees a reverse-chronological list of questions with recent activity. Other sorting options are planned.
 
@@ -54,7 +54,7 @@ Answer order on a question page is determined by score.  Score is derived from v
 
 ### Tags
 
-A **tag page** shows the name of the tag, its short description (if present), its long description (if present), and a list of questions using that tag.  (*Ordered how?  Assume filters are not MVP.*)
+A **tag page** shows the name of the tag, its short description (if present), and a list of questions using that tag in an unspecified order.  (Assume filters are not MVP.)
 
 A list of all tags with their short descriptions and links to tag pages is available.  (*And needs to be linked somewhere appropriate.*)
 
@@ -64,12 +64,13 @@ The **"ask question" page** allows a logged-in user to enter a question title, b
 
 Question bodies, answers, and tag descriptions use CommonMark.  When creating or editing them, users have access to a preview of the rendered content.  (TBD: subset of CommonMark for feedback (comments).)
 
-**Questions, answers, and tag descriptions** have affordances for the following:
+**Questions and answers** have affordances for the following:
 - edit (interacts with privileges)
 - show edit history
 - flag
 
-When **flagging** content, a user chooses a flag reason from a list and can also add custom text.  Flags are shown to moderators.  For flag-handling, see the moderation specification.  In the future, communities will be able to customize the built-in flag reasons.
+(TBD: how tag descriptions get created/edited.)
+
 
 ### Pagination
 
@@ -90,8 +91,7 @@ Search allows a user to enter text and/or tag names.  A search containing a tag 
 
 ### Other content
 
-Codidact will provide static help content (for now) and static page-footer content.
-
+Codidact will provide static help content editable by moderators, and static page-footer content editable by instance admins.
 
 
 ## Votes and Scores
@@ -102,9 +102,9 @@ For each answer we compute a score thus: (upvotes + bonus + N) / (upvotes + down
 
 We order answers by score, with newer answers winning ties.
 
-For questions older than (default) 6 months, new answers are labeled “new” and given a bonus in the scoring formula for the first (default) 7 days. This allows new answers to have more visibility when there are high-scoring answers present already. The amount of the bonus is TBD. All values are configurable per-site, including turning this feature off.
+Not MVP: For questions older than (default) 6 months, new answers are labeled “new” and given a bonus in the scoring formula for the first (default) 7 days. This allows new answers to have more visibility when there are high-scoring answers present already. The amount of the bonus is TBD. All values are configurable per-site, including turning this feature off.
 
-(Early, but not required for MVP): a user, after voting, can choose to make that vote public. People viewing the answer can see that there were N public upvotes and M public downvotes, take some action to see who they came from, and decide how to weigh those people’s opinions.
+Not MVP: a user, after voting, can choose to make that vote public. People viewing the answer can see that there were N public upvotes and M public downvotes, take some action to see who they came from, and decide how to weigh those people’s opinions.
 
 ([Source](https://forum.codidact.org/t/proposal-votes-scores-and-answer-order/385/19?u=cellio))
 
@@ -126,17 +126,13 @@ If there is a pending edit on a post, the post shows an indication of this fact.
 
 - How many approvals are needed, from reviewers other than the author?  Don't say two just because SE does; what's the right number?
 
-- Intentionally omitted: edit review queue.  We don't have review requirements for MVP (yet, at least).  We'll need some way to surface pending edits, but it doesn't have to be a review queue.  Maybe there's just a list of links to posts with pending edits available?
+- Intentionally omitted: edit review queue.  We don't have review requirements for MVP.  We'll need some way to surface pending edits, but it doesn't have to be a review queue.  Maybe there's just a list of links to posts with pending edits available?
 
 ## Flags
 
-Users can flag posts and comments.
+Users can flag posts and comments.  For MVP they get a textbox.  Post-MVP there will be built-in flag reasons (customizable).
 
-There is a default list of flag reasons plus "other" (free text).  List TBD.
-
-For questions, "should be closed" is an available flag reason.  Close flags are like close votes except for not being votes.
-
-Users with the ability to handle flags see an indication of a flag alongside the content.  Acting in accordance with the flag (deleting the target, voting to close, etc) validates the flag.
+Users with the ability to handle flags see an indication of a flag alongside the content and can accept or dismiss it.
 
 Moderators have access to a list of all pending flags.
 
