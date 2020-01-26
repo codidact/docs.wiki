@@ -110,6 +110,17 @@ Not MVP: a user, after voting, can choose to make that vote public. People viewi
 
 ## [Categories](https://github.com/codidact/docs/wiki/Categories)
 
+## Comments
+
+Questions and answers can have comments.
+
+Comments are threaded.  There is a way to see what a reply is a reply to, and there is a way to reply to an existing comment.
+
+A maximum of TBD number of comments is shown by default.  If there are too many comments to show, priority is given to comments that *begin* threads (with an indicator that there are more, e.g. "(N replies)" after the comment text).
+
+Comments support a subset of CommonMark to be specified.  (Basic text formatting yes, tables and embedded images no...)
+
+
 ## Editing
 
 All posts that are not locked (locks are not MVP) can be edited.
@@ -176,7 +187,6 @@ License-compliant could mean importing only data that predates the latest questi
 
 Other specs alluded to here that need to be written:
 
-- feedback (comments)
 - rate limits
 - user login and account creation (we will host our own instance of some off-the-shelf authentication thing)
 - runtime environment (what does an instance need)
