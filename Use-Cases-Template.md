@@ -23,8 +23,15 @@ If there are multiple alternative paths please list of all them. Use lists where
 
 ---
 
-**Required fields**:
-Name, Actor, Main flow
+### Required fields
+ - Name
+ - Actor
+ - Main flow
 
-**Optional fields, if applicable**:
-Subject area, Precondition(s), Trigger(s), Termination outcome, Use case association, Alternative flow
+### Optional fields, if applicable
+ - Subject area
+ - Precondition(s)
+ - Trigger(s) 
+ - Termination outcome
+ - Use case association
+ - Alternative flow
