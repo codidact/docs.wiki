@@ -3,23 +3,22 @@ For those new to use cases please read this for introduction:
 
 ## Markdown template
 ```
-Term | Description
---- | ---
-**Actor** | 
-**Precondition** |
-**Trigger** |
-**Main success scenario** |
-**Alternative path** |
-```
-If there are multiple preconditions or alternative paths then you can create multiple rows for each like so:
+**Title**
 
-Term | Description
---- | ---
-... | 
-**Precondition 1** |
-**Precondition 2** | 
-... | 
-**Precondition n** |
-**Alternative path 1** |
-... |
-**Alternative path n** |
+**Name**
+
+---
+
+**Actor**
+
+---
+
+**Main flow**
+```
+If there are multiple alternative paths please list of all them. Use lists where appropriate. 
+
+**Required fields**:
+Name, Actor, Main flow
+
+**Optional fields, if applicable**:
+Subject area, Precondition(s), Trigger(s), Termination outcome, Use case association, Alternative flow
