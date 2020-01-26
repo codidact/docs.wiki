@@ -60,11 +60,13 @@ The first level of moderation, intended for experienced users who are ready to d
 * May edit directly, without review.
 * May review suggested edits and flags.
 * May create tags.
-* May protect posts from being answered by any TL0s.  (*Note: protection is not yet MVP.*)
+* Not MVP: May protect posts from being answered by any TL0s.
 
 
 ## Trust Level 4 - Deputy
 This level adds moderation capabilities.
+
+*Reviews are not MVP, so this trust level is a no-op right now.  But leave it here so we can insert it in version 1.1 or 1.2.*
 
 **Requirements:**
 * At least **250** successful reviews completed, with at least two categories having at least **50** each.
@@ -82,7 +84,7 @@ Full moderators receive trust level 5, but may lose it upon becoming inactive.
 * Vetting by all current moderators.
 
 **New Perks:**
-* May permanently lock posts.
+* Not MVP: May permanently lock posts.
 * May soft-delete comments.
 * May suspend specific permissions for users.
 * May send private messages to users.
