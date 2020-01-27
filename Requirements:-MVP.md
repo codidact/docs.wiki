@@ -63,6 +63,11 @@ See: [[Technology-Stack]]
 
 There will not be a formal community creation process in MVP. We will start with existing Stack Exchange communities for now. ([source](https://forum.codidact.org/t/community-creation-in-mvp/115/5?u=luap42))
 
+## Introducing new people
+
+We will gently introduce new people into our community and teach them using the software and asking/answering. There'll be inline and in-time help and "wizards" rather than walls of text. We'll invite users to edit posts to fix spelling and grammar in other people's posts.
+
+
 ## Meta discussion communities ([source](https://forum.codidact.org/t/mvp-meta-site-concept/129/17?u=luap42))
 
 - We have meta sites for discussions about the community and the software. They either use a Q&A-based approach or a more discussion-oriented one.
