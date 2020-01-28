@@ -19,15 +19,19 @@ _This also does not try to capture the DB schema & setup debates from the forum.
         * Implicit decision: There are Help/FAQ pages in MVP
 * [Cookie Usage](https://forum.codidact.org/t/mvp-cookie-policy/196/8)
     * Restrictive and not used for nasty stuff
-* [Metas](https://github.com/codidact/docs/wiki/Categories)
-    * Meta will not be separate sites.
+* [Categories](https://github.com/codidact/docs/wiki/Categories)
+    * Meta is a category not a separate site.
     * Each community will start with a meta category with the enabled post types question and answer.
 * [Post Deletion, Closure](https://forum.codidact.org/t/mvp-proposal-quality-control/41/7)
     * Details of Closure & Deletion unclear
 * [Post Voting](https://forum.codidact.org/t/mvp-proposal-quality-control/41/7)
-    * Up/Down Voting
+    * Up/Down Voting on questions and answers
     * [Question Voting](https://forum.codidact.org/t/should-questions-have-votes/456/23)
-        * Questions contains up and downvotes separately (Assumption on Q-List & Q-Details page)
+        * Questions display up and downvotes separately (Assumption on Q-List & Q-Details page)
+* [Post Order](https://forum.codidact.org/t/proposal-votes-scores-and-answer-order/385/19?u=helmar)
+    * For each answer we display raw upvotes and downvotes. This makes controversy visible.
+    * For each answer we compute a score thus: (upvotes + bonus + N) / (upvotes + downvotes + bonus + 2N). Scores are not directly displayed. Default N is 1 but is configurable per-site.
+    * We order answers by score, with newer answers winning ties.
 * [Tags](https://forum.codidact.org/t/categorizing-questions-with-tags/43/6?u=helmar)
     * 1-5 tags per question
     * Tag names are alphanumerics and a few punctuation signs.
@@ -62,6 +66,10 @@ _This also does not try to capture the DB schema & setup debates from the forum.
     * [By affiliation out: Avatar Picture Host Discussion](https://forum.codidact.org/t/user-avatars-should-be-hosted-on-official-image-server-and-not-hotlink-to-external-services/349)
 * Badges
     * [Open badges](https://forum.codidact.org/t/would-it-be-interesting-to-have-open-badges/732?u=cellio)
+* [Post Order](https://forum.codidact.org/t/proposal-votes-scores-and-answer-order/385/19?u=helmar)
+    * For questions older than (default) 6 months, new answers are labeled “new” and given a bonus in the scoring formula for the first (default) 7 days. This allows new answers to have more visibility when there are high-scoring answers present already. The amount of the bonus is TBD. All values are configurable per-site, including turning this feature off.
+    * _There's discussion ongoing in the forum after the proposal was posted._   
+
 
 ## Codidact — What's out? — "Not ever"
 
@@ -73,7 +81,7 @@ _This also does not try to capture the DB schema & setup debates from the forum.
 * [User Moderation Capabilities](https://forum.codidact.org/t/mvp-proposal-user-interaction-moderation/42/15?u=helmar)
 * [Import Functionality](https://forum.codidact.org/t/mvp-data-import/48/19?u=helmar)
     * One-time operation sufficient for MVP
-    * Is in Func-Spec without forum decision
+    * Is in Func-Spec without forum decision  (there was early discussion in Discord, but good luck finding it)
     * [What to import](https://forum.codidact.org/t/how-should-we-specify-what-to-import-for-mvp/623)
 * [Question Closure Mechanics](https://forum.codidact.org/t/question-closure-in-mvp/106/32?u=helmar)
 * User Privileges
@@ -82,12 +90,7 @@ _This also does not try to capture the DB schema & setup debates from the forum.
         * The linked forum post is now in the [functional spec](https://github.com/codidact/docs/wiki/User-Privileges)
         * However, neither forum does not provide insight into what should be considered MVP
         Furthermore these trust levels bring tons of implicit requirements that are so far not within the MVP.     
-* [Post Order](https://forum.codidact.org/t/proposal-votes-scores-and-answer-order/385/19?u=helmar)
-    * For each answer we display raw upvotes and downvotes. This makes controversy visible.
-    * For each answer we compute a score thus: (upvotes + bonus + N) / (upvotes + downvotes + bonus + 2N). Scores are not directly displayed. Default N is 1 but is configurable per-site.
-    * We order answers by score, with newer answers winning ties.
-    * For questions older than (default) 6 months, new answers are labeled “new” and given a bonus in the scoring formula for the first (default) 7 days. This allows new answers to have more visibility when there are high-scoring answers present already. The amount of the bonus is TBD. All values are configurable per-site, including turning this feature off.
-    * _There's discussion ongoing in the forum after the proposal was posted._   
+
 
 ## MVP — Open (One or the other) — "We need a direction, which do we pick?"
 * [Authentication](https://forum.codidact.org/t/user-authentication-methods-in-mvp/46)
