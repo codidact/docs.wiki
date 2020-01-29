@@ -25,8 +25,8 @@
 | [ManassehKatz](https://forum.codidact.org/u/manassehkatz) |
 | [luap42](https://github.com/luap42) |
 | [rodol](https://github.com/rodolphito) |
-| Stormhunger |
-| weegee |
+| [Stormhunter](https://github.com/masonwheeler) |
+| [Daksh14 (WEEGEE)](https://github.com/Daksh14) |
 
 > *Note:* All team leads are administrators on the forum and Discord.
 
