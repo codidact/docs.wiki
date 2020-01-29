@@ -12,5 +12,7 @@ Both [ArtOfCode](https://github.com/ArtOfCode-) and [Marc Ranolfi](https://githu
 
 For GitHub the administrators are [Marc](https://github.com/ranolfi), [luap42 (Paul)](https://github.com/zoxuyu), [Daksh14 (WEEGEE)](https://github.com/Daksh14), and [ArtOfCode](https://github.com/ArtOfCode-). GitHub is organized into [teams](https://github.com/orgs/codidact/teams).
 
+Members are added to the 'Documentation' team following approval by either Docs Lead or Team Lead, and to the 'Core Developers' team(s) following approval by either Tech Lead or Team Lead. Some leeway granted for all leads to add members to all teams, subject to later review and approval.
 
+@mattjbrent is the "coordinator/lead/manager" (lacking a fitting term here) appointed by the Tech Lead for overseeing the landing-page development.
 
