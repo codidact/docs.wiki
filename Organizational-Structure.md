@@ -54,7 +54,5 @@ GitHub development is organized into [teams](https://github.com/orgs/codidact/te
 
 Members are added to the documentation or core developer team following approval by the respective team leader or the main team lead. Some leeway is granted for all team leads to add members to all teams, subject to later review and approval.
 
-## Landing Page Development
-
-[@mattjbrent](https://github.com/mattjbrent) is the project leader for the [landing page](https://github.com/codidact/landing-page/), appointed by the Tech Lead for overseeing that repository/project development.
+- [@mattjbrent](https://github.com/mattjbrent) is the project leader for the [landing page](https://github.com/codidact/landing-page/), appointed by the Tech Lead for overseeing that repository/project development.
 
