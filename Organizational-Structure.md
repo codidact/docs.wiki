@@ -8,12 +8,25 @@
 | Documentation Lead | [Monica Cellio](https://github.com/cellio) |
 | Tech Lead | [Marc Ranolfi](https://github.com/ranolfi) |
 
-### Admins
+### SysAdmins
 
 | Area | Team Member |
 | --- | --- |
 | [Home Page](https://codidact.org/) | [ManassehKatz](https://forum.codidact.org/u/manassehkatz) |
 | [Forum](https://forum.codidact.org/) | [Bertieb](https://forum.codidact.org/u/bertieb) |
+
+### Admins
+
+| Name |
+| --- |
+| [ArtOfCode](https://github.com/ArtOfCode-) |
+| [Monica Cellio](https://github.com/cellio) |
+| [Marc Ranolfi](https://github.com/ranolfi) |
+| [ManassehKatz](https://forum.codidact.org/u/manassehkatz) |
+| [luap42](https://github.com/luap42) |
+| [rodol](https://github.com/rodolphito) |
+| Stormhunger |
+| weegee |
 
 > *Note:* All team leads are administrators on the forum and Discord.
 
