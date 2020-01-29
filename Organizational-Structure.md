@@ -1,4 +1,6 @@
-## Team Leaders
+## Leadership
+
+### Team Leaders
 
 | Role | Team Member |
 | --- | --- |
@@ -6,7 +8,7 @@
 | Documentation Lead | [Monica Cellio](https://github.com/cellio) |
 | Tech Lead | [Marc Ranolfi](https://github.com/ranolfi) |
 
-## Admins
+### Admins
 
 | Area | Team Member |
 | --- | --- |
@@ -15,7 +17,7 @@
 
 > *Note:* All team leads are administrators on the forum and Discord.
 
-## Github Admins
+### Github Admins
 
 | Name |
 | --- |
