@@ -1,18 +1,45 @@
-This page will contain the organizational structure, which will likely evolve over time.
+## Team Leaders
 
-Current primary roles include:
+| Role | Team Member |
+| --- | --- |
+| Team Lead | [ArtOfCode](https://github.com/ArtOfCode-) |
+| Documentation Lead | [Monica Cellio](https://github.com/cellio) |
+| Tech Lead | [Marc Ranolfi](https://github.com/ranolfi) |
 
-* Team Lead - [ArtOfCode](https://github.com/ArtOfCode-)
-* Documentation Lead - [Monica Cellio](https://github.com/cellio)
-* Tech Lead - [Marc Ranolfi](https://github.com/ranolfi)
+## Admins
 
-All leads are administrators on the forum and Discord. The forum sysadmin is [Bertieb](https://forum.codidact.org/u/bertieb). [ManassehKatz](https://forum.codidact.org/u/manassehkatz) is the sysadmin for https://codidact.org/.
+| Area | Team Member |
+| --- | --- |
+| [Home Page](https://codidact.org/) | [ManassehKatz](https://forum.codidact.org/u/manassehkatz) |
+| [Forum](https://forum.codidact.org/) | [Bertieb](https://forum.codidact.org/u/bertieb) |
+
+> *Note:* All team leads are administrators on the forum and Discord.
+
+## Github Admins
+
+| Name |
+| --- |
+| [Marc Ranolfi](https://github.com/ranolfi) |
+| [ArtOfCode](https://github.com/ArtOfCode-) |
+| [luap42 (Paul)](https://github.com/zoxuyu) |
+| [Daksh14 (WEEGEE)](https://github.com/Daksh14) |
 
 Both [ArtOfCode](https://github.com/ArtOfCode-) and [Marc Ranolfi](https://github.com/ranolfi) are release engineers and, as such, have admin access to production environments.
 
-For GitHub the administrators are [Marc](https://github.com/ranolfi), [luap42 (Paul)](https://github.com/zoxuyu), [Daksh14 (WEEGEE)](https://github.com/Daksh14), and [ArtOfCode](https://github.com/ArtOfCode-). GitHub is organized into [teams](https://github.com/orgs/codidact/teams).
+***
 
-Members are added to the 'Documentation' team following approval by either Docs Lead or Team Lead, and to the 'Core Developers' team(s) following approval by either Tech Lead or Team Lead. Some leeway granted for all leads to add members to all teams, subject to later review and approval.
+## Codidact Development
 
-@mattjbrent is the "coordinator/lead/manager" (lacking a fitting term here) appointed by the Tech Lead for overseeing the landing-page development.
+GitHub development is organized into [teams](https://github.com/orgs/codidact/teams):
+
+* [Documentation Team](https://github.com/codidact/docs)
+* [Codidact Core Team](https://github.com/codidact/core)
+* [Landing Page Team](https://github.com/codidact/landing-page)
+* [Co-Design Framework](https://github.com/codidact/co-design)
+
+Members are added to the documentation or core developer team following approval by the respective team leader or the main team lead. Some leeway is granted for all team leads to add members to all teams, subject to later review and approval.
+
+## Landing Page Development
+
+[@mattjbrent](https://github.com/mattjbrent) is the "coordinator/lead/manager" (lacking a fitting term here) appointed by the Tech Lead for overseeing the landing-page development.
 
