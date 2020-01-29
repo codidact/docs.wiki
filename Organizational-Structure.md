@@ -56,5 +56,5 @@ Members are added to the documentation or core developer team following approval
 
 ## Landing Page Development
 
-[@mattjbrent](https://github.com/mattjbrent) is the "coordinator/lead/manager" (lacking a fitting term here) appointed by the Tech Lead for overseeing the landing-page development.
+[@mattjbrent](https://github.com/mattjbrent) is the project leader for the [landing page](https://github.com/codidact/landing-page/), appointed by the Tech Lead for overseeing that repository/project development.
 
