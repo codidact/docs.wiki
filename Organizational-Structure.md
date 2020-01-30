@@ -14,6 +14,7 @@
 | --- | --- |
 | [Home Page](https://codidact.org/) | [ManassehKatz](https://forum.codidact.org/u/manassehkatz) |
 | [Forum](https://forum.codidact.org/) | [Bertieb](https://forum.codidact.org/u/bertieb) |
+| *CDN (Cloudflare)* | [ArtOfCode](https://github.com/ArtOfCode-) |
 
 ### Admins
 
