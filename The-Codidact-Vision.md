@@ -12,7 +12,7 @@ Codidact is not an SE clone.  It's not just Q&A.  We're aiming higher, and we'll
 
 Our big ideas for the platform include:
 
-- Community-defined categories of content (like Q&A and wiki and blog), which support different types of posts and maybe different licenses.  Not everything is a question.  Graphic Design can do critiques; SciFi can have an on-site blog; Worldbuilding can have a question sandbox; User Experience can have its set of templates for common Balsamiq components.
+- Community-defined categories of content (like Q&A and wiki and blog), which support different types of posts and maybe different licenses.  Not everything is a question.  Graphic Design can do critiques; SciFi can have an on-site blog; Worldbuilding can have a question sandbox; User Experience can have a set of templates for common Balsamiq components.
 
 - Effective signposts for all users, whether new or experienced -- just-in-time help, action-oriented guidance when something isn't quite right, and transparency so users aren't left wondering why a post got the reaction it did.
 
