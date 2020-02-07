@@ -8,6 +8,8 @@ Every community is different and needs vary.  One size does not fit all, so our 
 
 We aspire to create software that is as accessible as possible, including localization.
 
+We have a [code of conduct](https://github.com/codidact/core/wiki/Codidact-Code-of-Conduct) that applies to this project and to the Codidact instance that we will host.
+
 ## Announcements
 
 If you are here because you want to *use* Codidact rather than being part of the team that's building the platform, you might want to sign up for our announcements mailing list.  Send email to **announcements-subscribe@codidact.org**.  The system will reply with a confirmation message; reply to that to complete your subscription.
