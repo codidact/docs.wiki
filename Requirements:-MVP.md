@@ -41,6 +41,17 @@ User profile:
   - Optional associated Stack Exchange account
 - Nice to have but not MVP: avatar
 
+On-site notifications ([source](https://forum.codidact.org/t/what-kinds-of-notifications-are-mvp/487/5?u=cellio)):
+- new answer to your question
+- anything that @-addresses you (comment pings)
+- edit to your post
+- suggested edit to your post
+- your question is closed or reopened
+- gained trust level (includes welcome message for new users at TL0)
+- message from moderators
+- new comment on your post (see post-MVP refinement)
+- voting activity on your post (could be aggregated) (see linked post for more about this)
+
 Interface:
 - Support for localization, meaning a place to hook it in.  MVP does not require actually localizing anything non-English, just that there be a path. ([source](https://discordapp.com/channels/634104110131445811/644016067441721344/644364650326130699))
 - Search: ([source](https://forum.codidact.org/t/on-site-search-including-metadata/60/7?u=cellio))
