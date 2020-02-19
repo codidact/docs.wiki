@@ -44,6 +44,6 @@ Comments on discussion posts will not be as aggressively collapsed as on questio
 
 A discussion can be resolved by either the author or a moderator. Resolving a discussion adds an answer in which the resolver describes the resolution.
 
-Discussion posts must be meta posts.
+Discussion posts may be used for meta posts, sandbox or other users as determined by each community.
 
 ([Source](https://forum.codidact.org/t/proposal-meta-and-discussion-posts/451/11?u=cellio))
