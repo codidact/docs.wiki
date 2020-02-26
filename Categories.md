@@ -1,6 +1,6 @@
 Content on a community is organized into *categories*.  Categories and *post types* are orthogonal.  Each category defines what post types are permitted in that category.
 
-Every site will have at least two categories: "main" (needs better naming) and meta.  *Meta is not a separate site.*  Meta is something like another tab across the top of the page, and clicking on it shows you meta content instead of main content.  Sites might define other categories, like "blog" or "critiques".  Because categories have implications for the UI and could cause confusion if numerous, sites are strongly encouraged to keep the number of categories small.  Categories are not tags.
+Every site will have at least two categories: Q&A and meta.  *Meta is not a separate site.*  Meta is something like another tab across the top of the page, and clicking on it shows you meta content instead of main content.  Sites might define other categories, like "blog" or "critiques".  Because categories have implications for the UI and could cause confusion if numerous, sites are strongly encouraged to keep the number of categories small.  Categories are not tags.
 
 To define a category, one must specify:
 - name (this is the name to be shown in the UI)
