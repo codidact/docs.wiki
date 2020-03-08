@@ -122,6 +122,8 @@ A maximum of TBD number of comments is shown by default.  If there are too many 
 
 Comments support a subset of CommonMark to be specified.  (Basic text formatting yes, tables and embedded images no...)
 
+**[Comment use cases](https://github.com/codidact/feature-development/tree/master/scoped/comments)** (includes muting notifications on your post/thread and archiving threads)
+
 
 ## Editing
 
@@ -140,6 +142,8 @@ If there is a pending edit on a post, the post shows an indication of this fact.
 - How many approvals are needed, from reviewers other than the author?  Don't say two just because SE does; what's the right number?
 
 - Intentionally omitted: edit review queue.  We don't have review requirements for MVP.  We'll need some way to surface pending edits, but it doesn't have to be a review queue.  Maybe there's just a list of links to posts with pending edits available?
+
+**[Editing use cases](https://github.com/codidact/feature-development/tree/master/scoped/edit)**
 
 ## Flags
 
@@ -162,6 +166,8 @@ TBD: Number of votes needed to take action.
 TBD: messaging to author of the question.
 
 The author receives a notification if a question is closed or reopened.
+
+**[Duplicate, close, and reopen use cases](https://github.com/codidact/feature-development/tree/master/scoped/flag)**
 
 
 ## [User privileges/trust levels](https://github.com/codidact/docs/wiki/User-Privileges)
