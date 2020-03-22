@@ -66,8 +66,6 @@ The first level of moderation, intended for experienced users who are ready to d
 ## Trust Level 4 - Deputy
 This level adds moderation capabilities.
 
-*Reviews are not MVP, so this trust level is a no-op right now.  But leave it here so we can insert it in version 1.1 or 1.2.*
-
 **Requirements:**
 * At least **250** successful reviews completed, with at least two categories having at least **50** each.
 
