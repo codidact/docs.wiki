@@ -6,7 +6,7 @@
 | --- | --- |
 | Team Lead | [ArtOfCode](https://github.com/ArtOfCode-) |
 | Documentation Lead | [Monica Cellio](https://github.com/cellio) |
-| Tech Lead | [Marc Ranolfi](https://github.com/ranolfi) |
+| Tech Leads | [Marc Ranolfi](https://github.com/ranolfi) and luap42 |
 
 ### SysAdmins
 
@@ -58,4 +58,4 @@ Members are added to the documentation or core developer team following approval
 - [@mattjbrent](https://github.com/mattjbrent) is the project leader for the [landing page](https://github.com/codidact/landing-page/), appointed by the Tech Lead for overseeing that repository/project development.
 - [@Mithrandir24601](https://github.com/Mithrandir24601) is the group leader for developer documentation, appointed by the Docs Lead.
 
-
+*There are other leads; this page is not up to date.*
