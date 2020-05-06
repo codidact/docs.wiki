@@ -1,5 +1,7 @@
 **Status:** draft.
 
+Tracking spreadsheet by tl (here)[https://docs.google.com/spreadsheets/d/1RzHFAHEm2XEnUpkNVocAOHw5MNi3ABD8FxIIuTpLn_M/edit?usp=sharing].
+
 Codidact will have a system of **trust levels** for user actions.  These trust levels are based on specific site activity, not achieving specific reputation scores.
 
 Numbers shown in bold are the defaults for full, active sites.  We will also support a scaling factor for "small" or "new" sites, so privileges are achievable.
