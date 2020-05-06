@@ -30,6 +30,7 @@ A level of trust for new members.
 * May post N questions per day, where N is the number of well-received questions or answers already posted, but at least 5.  (Set a minimum so there's an increase from the previous level.)
 * May upvote.
 * May suggest edits.
+* May suggest duplicates.
 * May raise flags anywhere.
 * May post up to **10** comments per day on other people's questions/answers.
 
