@@ -1,6 +1,6 @@
 **Status:** draft.
 
-Tracking spreadsheet by tl (here)[https://docs.google.com/spreadsheets/d/1RzHFAHEm2XEnUpkNVocAOHw5MNi3ABD8FxIIuTpLn_M/edit?usp=sharing].
+Tracking spreadsheet by tl [here](https://docs.google.com/spreadsheets/d/1RzHFAHEm2XEnUpkNVocAOHw5MNi3ABD8FxIIuTpLn_M/edit?usp=sharing).
 
 Codidact will have a system of **trust levels** for user actions.  These trust levels are based on specific site activity, not achieving specific reputation scores.
 
