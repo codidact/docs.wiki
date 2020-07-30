@@ -1,4 +1,4 @@
-**Status:** draft.
+**Status:** [deprecated](https://github.com/codidact/docs/wiki/Functional-Spec:-Granting-Privileges-(Abilities)-(Take-2)).
 
 Tracking spreadsheet by tl [here](https://docs.google.com/spreadsheets/d/1RzHFAHEm2XEnUpkNVocAOHw5MNi3ABD8FxIIuTpLn_M/edit?usp=sharing).
 
