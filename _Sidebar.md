@@ -1,12 +1,13 @@
 ## Links
-### Codidact.org
+### Codidact
 * [Codidact.org](https://codidact.org)
-* [Codidact Forum](https://forum.codidact.org)
+* [Codidact.com](https://codidact.com)
+* [Codidact Meta](https://meta.codidact.com)
 
 ### Development
 * [Github](https://github.com/codidact)
   * [Documentation Team](https://github.com/codidact/docs)
-  * [Codidact Core Team](https://github.com/codidact/core)
+  * [QPixel software](https://github.com/codidact/qpixel)
   * [Landing Page Team](https://github.com/codidact/landing-page)
   * [Co-Design Framework](https://github.com/codidact/co-design)
   * [Codidact Wiki](https://github.com/codidact/docs/wiki)
