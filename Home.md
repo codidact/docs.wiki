@@ -8,11 +8,11 @@ Every community is different and needs vary.  One size does not fit all, so our 
 
 We aspire to create software that is as accessible as possible, including localization.
 
-We have a [code of conduct](https://github.com/codidact/core/wiki/Codidact-Code-of-Conduct) that applies to this project and to the Codidact instance that we will host.
+We have a [code of conduct](https://github.com/codidact/core/wiki/Codidact-Code-of-Conduct) that applies to this project and to the Codidact instance that we host.
 
 ## Announcements
 
-If you are here because you want to *use* Codidact rather than being part of the team that's building the platform, you might want to sign up for our announcements mailing list.  Send email to **announcements-subscribe@codidact.org**.  The system will reply with a confirmation message; reply to that to complete your subscription.
+If you are here because you want to &mdash; or currently do &mdash; *use* Codidact rather than being part of the team that's building the platform, you might want to sign up for our announcements mailing list.  Send email to **announcements-subscribe@codidact.org**.  The system will reply with a confirmation message; reply to that to complete your subscription.
 
 We'll send email to the announcement list when there are major milestones and when any new community launches.  You can also follow us on Twitter: [@CodidactQA](https://twitter.com/CodidactQA).
 
@@ -20,26 +20,18 @@ We'll send email to the announcement list when there are major milestones and wh
 
 - [Requirements](https://github.com/codidact/docs/wiki/Requirements:-MVP) 
 - [Functional specification](https://github.com/codidact/docs/wiki/Functional-Specification)
-- [Forum discussions](https://forum.codidact.org/) -- of particular note is the MVP tag.  Help us prioritize and refine feature ideas!  All are welcome.
 
 For actual development: 
 - [GitHub](https://github.com/codidact)
-- [Coding standards](https://forum.codidact.org/t/psa-please-review-our-coding-standards-before-we-can-start-coding/508)
 - [Co-Design CSS framework](https://design.codidact.org/)
-- [Technology stack](https://github.com/codidact/docs/wiki/Technology-Stack)
-- Database schema is currently being [discussed on the forum](https://forum.codidact.org/t/schema-discussions/533)
-- Core software is licensed AGPL v3 ([source](https://forum.codidact.org/t/what-software-license-should-we-use/205/29?u=cellio))
 
+We are currently using the [QPixel software](https://github.com/codidact/qpixel), which is written in Ruby on Rails.
 
-We have a [Discord server](https://discord.gg/KEUQpdf) for casual chat.  Please bring conversations that require broader input to the forum.  We're trying to move artifacts out of there so nobody has to dig through Discord, and are archiving some old channels there.
-
-Who are we?  Lots of folks, many of whom are dissatisfied Stack Exchange moderators and users.  See also: [organizational structure](https://github.com/codidact/docs/wiki/Organizational-Structure).
+We have a [Discord server](https://discord.gg/KEUQpdf) for casual chat.  Please bring conversations that require broader input to [Codidact Meta](https://meta.codidact.com). 
 
 We share many goals and some people with another project you might want to know about: [TopAnswers](https://topanswers.xyz/).
 
 
-# Project TODO list:
+# Project TODO list
 
-* Decide on the community management approach.
-
-* Decide on which site(s) to build first.
+You can see the project TODO on [Trello](https://trello.com/b/BK4uxLoP/codidact-todo).
