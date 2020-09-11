@@ -3,6 +3,7 @@
 * [Codidact.org](https://codidact.org)
 * [Codidact.com](https://codidact.com)
 * [Codidact Meta](https://meta.codidact.com)
+* [Communities Discord server](https://discord.gg/wXQSNbd)
 
 ### Development
 * [Github](https://github.com/codidact)
