@@ -30,4 +30,4 @@ These are our broad goals.  Codidact will evolve over time as we learn more from
 
 ----
 
-(Originally [posted](https://forum.codidact.org/t/a-vision-for-codidact/830?u=cellio) on the forum, 2020-01-26.)
+(Originally [posted](https://forum.codidact.org/t/a-vision-for-codidact/830?u=cellio) on the forum, 2020-01-26. [Reposted](https://meta.codidact.com/articles/276296) on Codidact Meta, 2020-06-25)
