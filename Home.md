@@ -32,6 +32,6 @@ We have a [Discord server](https://discord.gg/KEUQpdf) for casual chat.  Please 
 We share many goals and some people with another project you might want to know about: [TopAnswers](https://topanswers.xyz/).
 
 
-# Project TODO list
+# Deprecated project TODO list
 
-You can see the project TODO on [Trello](https://trello.com/b/BK4uxLoP/codidact-todo).
+You can see the project TODO on [Trello](https://trello.com/b/BK4uxLoP/codidact-todo). Please note that we are no longer actively adding new things to this list - [this card](https://trello.com/c/mf6nxm1i) tells you where issues now belong/are stored.
