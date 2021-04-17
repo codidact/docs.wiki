@@ -12,7 +12,7 @@
   * [Landing Page Team](https://github.com/codidact/landing-page)
   * [Co-Design Framework](https://github.com/codidact/co-design)
   * [Codidact Wiki](https://github.com/codidact/docs/wiki)
-* [Trello TODO list](https://trello.com/b/BK4uxLoP/codidact-todo)
+* [Deprecated Trello TODO list](https://trello.com/b/BK4uxLoP/codidact-todo)
 
 ### Social Media
 * [Discord Server](https://discord.gg/WZ7aTst)
