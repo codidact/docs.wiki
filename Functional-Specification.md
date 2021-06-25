@@ -167,8 +167,9 @@ TBD: messaging to author of the question.
 
 The author receives a notification if a question is closed or reopened.
 
-**[Duplicate, close, and reopen use cases](https://github.com/codidact/feature-development/tree/master/scoped/flag)**
+[Duplicate, close, and reopen use cases](https://github.com/codidact/feature-development/tree/master/scoped/flag)
 
+**[Draft functional spec for duplicates and hold votes](https://github.com/codidact/docs/wiki/Duplicates-and-Hold-Votes)**
 
 ## [User privileges/trust levels](https://github.com/codidact/docs/wiki/User-Privileges)
 
