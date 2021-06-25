@@ -1,3 +1,5 @@
+*Draft for discussion*
+
 Codidact supports duplicate suggestions and hold suggestions.  Duplicates are not a type of hold -- the focus of a duplicate is "get to an answer more quickly", while hold is more about closing a question down until problems are addressed.  We think the user experience of duplicates can be improved if they're not treated as closures/holds.
 
 ## Duplicates
