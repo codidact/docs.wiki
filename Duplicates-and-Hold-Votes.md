@@ -1,6 +1,6 @@
 *Draft for discussion*
 
-Codidact supports duplicate suggestions and hold suggestions.  Duplicates are not a type of hold -- the focus of a duplicate is "get to an answer more quickly", while hold is more about closing a question down until problems are addressed.  We think the user experience of duplicates can be improved if they're not treated as closures/holds.
+Codidact supports duplicate suggestions and hold suggestions.  Duplicates are not a type of hold -- the focus of a duplicate is "get to an answer more quickly" and link posts together, while hold is more about closing a question down until problems are addressed.  We think the user experience of duplicates can be improved if they're not treated as closures/holds.
 
 ## Duplicates
 
@@ -15,11 +15,11 @@ Background links (not entirely current, but close enough):
 
 ### Suggesting a duplicate
 
-Anybody can propose that a top-level post is a duplicate of another top-level post in the same category.
+Anybody can propose that a top-level post is a duplicate of another top-level post in the same community.  (This could be a different category.)  This spec also covers "superseded" or other duplicate-like phrasings -- the behavior is the same, even if a community customizes its wording.
 
 To suggest a duplicate, any user can:
   - select the Tools menu under the post
-  - select "suggest duplicate" from the menu
+  - select "suggest duplicate" from the menu  (move "close" to this menu at the same time to reduce confusion)
   - fill out an in-page form with a required link and an optional comment (the comment can be helpful when it's not obvious why the other question is a duplicate)
 
 *Should we disable the option if you have a suggestion pending, i.e. one suggestion per user at a time?*
@@ -27,12 +27,18 @@ To suggest a duplicate, any user can:
 On submission:
   - A "Possible duplicate" comment thread is created or updated.  A comment is added with the link and (if provided) additional comment.  These comments are attributed (duplicate suggestions are not anonymous).
   - If there are now enough votes for the same duplicate target ("enough" to be defined), the question is marked as a duplicate.
-  - Otherwise, for the author of the post, we display a notice with action buttons (described below).
+  - Otherwise, for the author of the post, we display a notice with action buttons (described below).  For those with the Curate ability, we provide a way to register agreement or disagreement (described below).
   - The author and everybody who has already answered the question receive inbox notifications of suggested duplicates.
   - The author receives an inbox notification if the question is marked as a duplicate by community votes.
   - State changes (marking a question as a duplicate or reversing it) are recorded in the post history.
 
 While duplicate suggestions are pending, starting an answer generates a "hey, this might be a duplicate" alert, form and wording to be determined.  This serves two purposes: (a) if you know enough to answer the question you probably know enough to contribute to the evaluation of whether it's a duplicate, and (b) you might want to answer that other question instead (or in addition).
+
+### Curators
+
+Users with the Curate ability can disagree with duplicate suggestions.  On viewing the post, the curator sees the "possible duplicate" link(s) (like the author does), along with a "disagree" button for each.  On activating the button, the user is given a modal with a place to type an optional comment, which is added to the thread.  The vote count for the duplicate is decremented.
+
+The notice is updated to add something like "N curators disagreed".  (Again, only the author and curators -- the people who can act on it -- see this notice.  This information helps them make decisions.)
 
 ### Feedback to author
 
@@ -44,7 +50,7 @@ The author sees a notice on the question along the following lines:
 
 And two buttons: "Yes, it's a duplicate" and "No, I will edit".
 
-If the author agrees it's a duplicate, the question is so marked (author's vote is binding).  A notice is added and "[duplicate]" is added to the title.
+If the author agrees it's a duplicate, the question is so marked (author's vote is binding).  A notice is added and "[duplicate]" is added to the title.  If there are multiple suggestions, the author selects one or more.
 
 If the author disagrees and begins an edit (either via the button or the usual way):
 
@@ -60,7 +66,23 @@ Users who can review edits see a notice on the post (similar to the "suggested e
 
 Entering the review shows the diff (like for a suggested edit) and includes a link to the suggested duplicate.  It'd be nice to be also show it somehow, but a link is sufficient at least initially.
 
-The options for the review are "Not a duplicate" and "Still a duplicate".  Choosing "still a duplicate" prompts for a comment and is treated like a duplicate vote.  Choosing "not a duplicate" resolves the suggestions -- the question is reset to its "ordinary" state, with the resolution being logged in the post history, and the "possible duplicate" comment thread is archived.  (Subsequent duplicate suggestions start over with a new thread.)
+The options for the review are "Not a duplicate" and "Still a duplicate".  
+
+- Choosing "still a duplicate" prompts for a comment and is treated like a duplicate vote.  If there are multiple duplicate suggestions, the reviewer checks off which ones apply (maybe it's not a dupe of A any more but still is of B).
+
+- Choosing "not a duplicate" resolves the suggestions -- the question is reset to its "ordinary" state, with the resolution being logged in the post history, and the "possible duplicate" comment thread is archived.  (Subsequent duplicate suggestions start over with a new thread.)
+
+### Reopening
+
+If a post was marked as a duplicate, everybody sees the duplicate notice.  Those with the curate ability also get the "disagree" button, like when duplicate votes are still pending.  Here the comment is required -- explain why the duplicate status should be removed.  The comment is added to a "possibly not a duplicate" thread.  The duplicate notice is updated for the author and curators to add something like:
+
+> This question might have been incorrectly marked as a duplicate.  Community members provided the following feedback: (comment text, link to thread).
+
+
+### Unaddressed issues
+
+- Retracting votes
+- Third-party edit from someone trying to help -- how does that affect the flow?
 
 
 ## Hold
