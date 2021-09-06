@@ -69,7 +69,7 @@ If the author disagrees and begins an edit (either via the button or the usual w
 
 - If the author does not yet have the Edit ability, the duplicate notice remains and is updated to add a message along the lines of "thanks for your edit; the community will review to see if it's not a dupe any more" (not those words).  The community sees something like "the author edited this post in response to duplicate suggestions" and, for those who can review edits, an invitation to do so.
 
-### Edit review
+### Review: problem solved?
 
 Users who can review edits see a notice on the post (similar to the "suggested edit pending" one) that says something like: "This question was suggested as a duplicate of (link) and the author has edited to address the suggestion.  (review button)".
 
@@ -83,7 +83,7 @@ The options for the review are "Not a duplicate" and "Still a duplicate".
 
 ### Reopening
 
-If a post was marked as a duplicate, everybody sees the duplicate notice.  Those with the Participate Everywhere ability also get the "disagree" button, like when duplicate votes are still pending.  Here the comment is required -- explain why the duplicate status should be removed.  The comment is added to a "possibly not a duplicate" thread.  The duplicate notice is updated for the author and curators to add something like:
+If a post was marked as a duplicate, everybody sees the duplicate notice.  Those with the Participate Everywhere ability also get the "disagree" button, like when duplicate votes are still pending.  Here the comment is required -- explain why the duplicate status should be removed.  The comment is added to a "possibly not a duplicate" thread.  The duplicate notice is updated to add something like:
 
 > This question might have been incorrectly marked as a duplicate.  Community members provided the following feedback: (comment text, link to thread).
 
@@ -92,6 +92,7 @@ If a post was marked as a duplicate, everybody sees the duplicate notice.  Those
 
 - Retracting votes
 - Third-party edit from someone trying to help -- how does that affect the flow?
+- Vote threshold
 
 
 ## Hold
