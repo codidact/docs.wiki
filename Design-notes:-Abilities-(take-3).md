@@ -42,8 +42,23 @@ There's code (and a scheduled job) to recalculate abilities, which ignores abili
 
 ## UI needs
 
+### Ability help pages
+
 The existing abilities pages will need to work with these new ones too.  I don't know what that means for the "how do I earn this?" part of the page that shows your progress.  That seems to be pretty tied to posts, edits, and flags; what do we need to do to support recency thresholds?
 
-There is an admin page for setting the thresholds for the Wilson abilities.  We need something similar for setting the recency thresholds.  We do not want to combine Wilson and recency criteria in the same ability.  Whether this means we should have two pages (or sections or tabs) or try to combine everything in one is TBD.
+### Configuring abilities
+
+There is an admin page for setting the thresholds for the Wilson abilities.  It looks like this:
+
+<img width="819" height="421" alt="screenshot" src="https://github.com/user-attachments/assets/b604570b-2c3b-4cc7-9b32-e98c6a8e745b" />
+
+We need something similar for setting the recency thresholds, something like this:
+
+<img width="808" height="137" alt="mockup" src="https://github.com/user-attachments/assets/8bc41fb3-ab97-4fed-9f74-001dfc0ffb86" />
+
+
+We do not want to combine Wilson and recency criteria in the same ability.  Whether this means we should have two tables on the same page or try to combine everything in one is TBD.
+
+### Managing individual user abilities
 
 The user mod tools "privileges" page supports granting, suspending, and revoking abilities (and other things like admin and staff status).  That page needs to work with the new abilities too.  It's possible that we would get this "for free"; I haven't looked at how that code works, specifically where it's getting its list.
