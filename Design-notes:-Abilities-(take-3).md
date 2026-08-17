@@ -1,4 +1,4 @@
-[Abilities (take 2)](https://github.com/codidact/docs/wiki/Functional-Spec:-Granting-Privileges-(Abilities)-(Take-2)) was an improvement, but there are still challenges.  Abilities based on Wilson scores for all time can be hard to earn; that one declined flag three years ago will haunt you forever on communities where you can't overwhelm it with hundreds of accepted flags.  They're also hard for users to understand.  Wilson scores are great for *sorting* but not so great for evaluating abilities.  We need a better way.
+[Abilities (take 2)](https://github.com/codidact/docs/wiki/Functional-Spec:-Granting-Privileges-(Abilities)-(Take-2)) was an improvement, but there are still challenges.  Abilities based on Wilson scores for all time can be hard to earn; that one declined flag three years ago will haunt you forever on communities where you can't overwhelm it with hundreds of accepted flags.  They're also hard for users to understand.  Wilson scores are great for *sorting* but not so great for *making specific determinations*.  We need a better way.
 
 We did some initial exploration in [the GitHub issue for Abilities 2.0](https://github.com/codidact/qpixel/issues/1901) (which is really take 3 I guess).  We want to, for now, *supplement* the existing abilities with some new ones, and then we can look at migrating existing ones if the idea seems sound.  That way we don't disrupt anything but we do add some new capabilities.
 
@@ -35,16 +35,18 @@ To this we would add fields for the score/number pairs for each of post, edit, a
   flag_recent_percent_threshold: ~
 ```
 
-Existing abilities are defined in that YAML file, which might give the impression that you can add new ones that way, but that's not true.  You couldn't, because you'd have no way from YAML to tell Qpixel what to *do* about those abilities.  For better or worse, we hardcode specific ability names in the controllers that apply them and the models that check them.  This will all be true of abilities defined via recency thresholds, too -- the code that decides whether you can [see recent comments](https://github.com/codidact/qpixel/issues/1650) would check a "curate_comments" ability.
+New abilities would also list the existing thresholds, setting them to '~'.  No ability shall use both sets of thresholds.
 
-There's code (and a scheduled job) to recalculate abilities, which ignores abilities that don't have any score thresholds to check (i.e. Moderator).  We'll need to extend this code to recalculate recency-threshold-based abilities too.
+Existing abilities are defined in that YAML file, which might give the impression that you can just add new ones that way, but that's not true.  You couldn't, because you'd have no way from YAML to tell Qpixel what to *do* about those abilities.  For better or worse, we hardcode specific ability names in the controllers that apply them and the models that check them.  This will all be true of abilities defined via recency thresholds, too -- the code that decides whether you can [see recent comments](https://github.com/codidact/qpixel/issues/1650) would check a "curate_comments" ability.
+
+There's code (and a scheduled job) to recalculate abilities, which ignores abilities that don't have any score thresholds to check (i.e. Moderator).  We'll need to extend this code to recalculate recency-threshold-based abilities too.  It appears that the recalc queue already supplies the necessary inputs, so we probably don't need to change anything about how that queue gets populated.
 
 
 ## UI needs
 
 ### Ability help pages
 
-The existing abilities pages will need to work with these new ones too.  I don't know what that means for the "how do I earn this?" part of the page that shows your progress.  That seems to be pretty tied to posts, edits, and flags; what do we need to do to support recency thresholds?
+The existing abilities pages will need to work with these new ones too.  I don't know what that means for the "how do I earn this?" part of the page that shows your progress.  That seems to be pretty tied to scores for posts, edits, and flags; what do we need to do to support recency thresholds?
 
 ### Configuring abilities
 
