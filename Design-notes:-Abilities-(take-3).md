@@ -22,7 +22,7 @@ Abilities are configured in `db/seeds/abilities.yml` with name, icon, summary, h
   flag_score_threshold: 0.95   # min +36/-0
 ```
 
-To this we would add fields for the score/number pairs for each of post, edit, and flag.  We'll add them to the existing abilities to simplify loading but set them to `~` (which means "ignore").  The real value here is in defining new abilities, like this:
+To this we would add fields for the score/number pairs for each of post, edit, and flag.  This would let us define new abilities, like this:
 
 ```yaml
 - name: Edit Related Posts
@@ -35,9 +35,9 @@ To this we would add fields for the score/number pairs for each of post, edit, a
   flag_recent_percent_threshold: ~
 ```
 
-New abilities would also list the existing thresholds, setting them to '~'.  No ability shall use both sets of thresholds.
+**TBD:** add all fields to all abilities, using `~` for the ones that don't apply, or define only the ones we're going to use for that ability?  Regardless of which we do, no ability shall set both Wilson and threshold values.  This is a hard requirement within type (post, edit, flag) and a strong preference across types; we might be able to do Wilson posts and recency flags, but doing so *comprehensibly* would be a challenge and we don't need that complexity.
 
-Existing abilities are defined in that YAML file, which might give the impression that you can just add new ones that way, but that's not true.  You couldn't, because you'd have no way from YAML to tell Qpixel what to *do* about those abilities.  For better or worse, we hardcode specific ability names in the controllers that apply them and the models that check them.  This will all be true of abilities defined via recency thresholds, too -- the code that decides whether you can [see recent comments](https://github.com/codidact/qpixel/issues/1650) would check a "curate_comments" ability.
+Abilities are defined in the YAML file; this is necessary, not sufficient.  The Qpixel code also needs to know how to apply abilities.  For better or worse, we hardcode specific ability names in the controllers that apply them and the models that check them.  This will all be true of abilities defined via recency thresholds, too -- the code that decides whether you can [see recent comments](https://github.com/codidact/qpixel/issues/1650) would check a "curate_comments" ability.
 
 There's code (and a scheduled job) to recalculate abilities, which ignores abilities that don't have any score thresholds to check (i.e. Moderator).  We'll need to extend this code to recalculate recency-threshold-based abilities too.  It appears that the recalc queue already supplies the necessary inputs, so we probably don't need to change anything about how that queue gets populated.
 
