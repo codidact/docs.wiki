@@ -4,6 +4,12 @@ We did some initial exploration in [the GitHub issue for Abilities 2.0](https://
 
 The big idea here is to count not all-time Wilson score but "at least X% positive of the last N".  For example, at least 80% of the last 20 flags to unlock comment curation, or at least 90% of the last 10 suggested edits to unlock adding related links.  Those numbers are just examples; as with existing abilities, these would be configurable.  We'll call these new parameters "recency thresholds" (percent and number).
 
+## Example use cases
+
+- Curate comments: see a list of recent comments, can delete comments  (depends on flags)
+- Manage related posts: add or delete links on a top-level post to other posts on the community (or network?)  (depends on edits?)
+- Delete spam: delete posts that have pending spam flags (from someone else)  (depends on flags)
+
 ## Backend approach
 
 The existing abilities system actually has one ability that does not depend on Wilson scores: Moderator.  It's treated as an ability and you *could* set score requirements (please don't), but it's this sort of un-Wilson ability nestled in there with all the others, using the same infrastructure for ability pages, listing abilities on the user profile, etc.  It seems like we could hook into that.
